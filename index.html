@@ -73,7 +73,7 @@
     .fee-note { background: var(--blue-dark); color: var(--bg-white); padding: var(--space-20) var(--space-24); border-radius: var(--radius-xl); font-size: .85rem; text-align: left; box-shadow: 0 8px 24px rgba(var(--blue-dark-rgb), .18); }
     .fee-note p { color: var(--bg-white) !important; font-weight: var(--weight-bold); margin: 0 0 var(--space-8); }
     .fee-note li { color: #eaf3f9; margin-bottom: var(--space-8); line-height: var(--leading-normal); }
-    .fee-note ol { margin: 0; padding-left: 18px; }
+    .fee-note p.fee-def { color: #eaf3f9 !important; font-weight: normal; margin: 0; line-height: var(--leading-normal); }
     .fee-example { background: #f4fbf8; border-left: 4px solid var(--gradient-green-end); padding: var(--space-12) var(--space-18); border-radius: 0 var(--radius-md) var(--radius-md) 0; text-align: left; }
     .fee-example-label { font-size: .72rem; font-weight: var(--weight-bold); letter-spacing: .06em; text-transform: uppercase; color: var(--gradient-green-end); margin-bottom: var(--space-4); }
     .fee-example p { font-size: .85rem; color: #3d4d5a; margin: 0; }
@@ -361,7 +361,6 @@
     .ph { background: var(--bg-white); border: 1px solid #e9f0f5; border-radius: var(--radius-lg); padding: var(--space-14) var(--space-12);
       display: grid; grid-template-rows: auto auto auto auto 1fr auto;
       box-shadow: 0 4px 16px rgba(var(--blue-dark-rgb), .06); }
-    .ph-tag { font-size: var(--font-10); font-weight: var(--weight-bold); letter-spacing: .12em; text-transform: uppercase; color: #9aa8b3; }
     .ph-name { font-size: var(--font-15); font-weight: var(--weight-bold); color: var(--blue-dark); margin: 2px 0 1px; line-height: 1.15; }
     .ph-dur { font-size: var(--font-11); color: var(--blue-primary); font-weight: var(--weight-semibold); margin-bottom: var(--space-9); }
     .ph-bar { height: 4px; border-radius: 2px; margin-bottom: var(--space-10); }
@@ -1034,11 +1033,11 @@
             </div>
             <div class="uis-item">
               <div class="uis-ic"><i data-lucide="file-search"></i></div>
-              <p>Revisión exhaustiva de los pagos delegados de IT, identificando los importes no compensados y las oportunidades de recuperación.</p>
+              <p>Revisión exhaustiva de los pagos delegados de IT, bonificaciones, contratos y horas extraordinarias, identificando los importes no compensados y las oportunidades de recuperación.</p>
             </div>
             <div class="uis-item">
               <div class="uis-ic"><i data-lucide="calculator"></i></div>
-              <p>Cuantificación de los importes recuperables y de los ahorros recurrentes.</p>
+              <p>Cuantificación precisa de los importes recuperables y de los ahorros recurrentes, apoyada en herramientas avanzadas de análisis de grandes volúmenes de datos.</p>
             </div>
             <div class="uis-item">
               <div class="uis-ic"><i data-lucide="landmark"></i></div>
@@ -1046,7 +1045,7 @@
             </div>
             <div class="uis-item">
               <div class="uis-ic"><i data-lucide="users"></i></div>
-              <p>Equipo de expertos con dedicación completa y capacidad de movilización inmediata.</p>
+              <p>Equipo multidisciplinar de expertos con dedicación especializada, amplio conocimiento normativo y capacidad de movilización inmediata.</p>
             </div>
             <div class="uis-item">
               <div class="uis-ic"><i data-lucide="monitor-check"></i></div>
@@ -1081,12 +1080,12 @@
         <div class="phz phz-b"><span class="phz-line"></span><span class="phz-label">Fase B <span class="phz-name">&middot; Regularizaci&oacute;n y recuperaci&oacute;n</span></span></div>
       </div>
       <div class="ph-grid">
-        <div class="ph a"><div class="ph-tag">Inicio</div><div class="ph-name">Encuadre</div><div class="ph-dur">ASAP</div><div class="ph-bar"></div><ul><li>Recolecci&oacute;n de la documentaci&oacute;n necesaria</li><li>Per&iacute;metro</li><li>Plan de trabajo</li><li>Calendario</li></ul><div class="ph-out"><b>Entregables</b>Listado de documentaci&oacute;n<br>Plan de proyecto y etapas<br></div></div>
-        <div class="ph a"><div class="ph-tag">Fase A1</div><div class="ph-name">Diagn&oacute;stico</div><div class="ph-dur">2 semanas</div><div class="ph-bar"></div><ul><li>Revisi&oacute;n de las pr&aacute;cticas actuales</li><li>CNAE aplicado</li><li>Tipos AT/EP</li><li>Cotizaciones abonadas</li><li>Pagos delegados de IT</li></ul><div class="ph-out"><b>Entregables</b>Informe de evaluaci&oacute;n jur&iacute;dica y t&eacute;cnica<br>Resumen de riesgos<br></div></div>
-        <div class="ph a"><div class="ph-tag">Fase A2</div><div class="ph-name">Validaci&oacute;n</div><div class="ph-dur">1 semana</div><div class="ph-bar"></div><ul><li>Determinaci&oacute;n de los cambios adecuados</li><li>C&oacute;digos CNAE apropiados</li><li>Revisi&oacute;n de las ocupaciones</li><li>Detecci&oacute;n de prestaciones de IT no compensadas</li></ul><div class="ph-out"><b>Entregables</b>Informe de an&aacute;lisis de clasificaci&oacute;n y prestaciones de IT<br>Documentaci&oacute;n de justificaci&oacute;n t&eacute;cnica<br></div></div>
-        <div class="ph a"><div class="ph-tag">Fase A3</div><div class="ph-name">Cuantificaci&oacute;n</div><div class="ph-dur">1 semana</div><div class="ph-bar"></div><ul><li>C&aacute;lculo de las sobrecotizaciones y de los importes recuperables, tanto en AT/EP como en pagos delegados de IT</li></ul><div class="ph-out"><b>Entregables</b>Informe de revisi&oacute;n de cotizaciones<br>Listado de regularizaciones identificadas<br></div></div>
-        <div class="ph b"><div class="ph-tag">Fase B5 &middot; WP5</div><div class="ph-name">Regularizaci&oacute;n</div><div class="ph-dur">2 semanas</div><div class="ph-bar"></div><ul><li>Presentaci&oacute;n de las solicitudes y defensa ante los organismos competentes</li></ul><div class="ph-out"><b>Entregables</b>Escritos jur&iacute;dicos listos<br>Informe sobre los procedimientos<br></div></div>
-        <div class="ph b"><div class="ph-tag">Fase B6 &middot; WP7</div><div class="ph-name">Recuperaci&oacute;n</div><div class="ph-dur">Seg&uacute;n la administraci&oacute;n</div><div class="ph-bar"></div><ul><li>Seguimiento hasta la recuperaci&oacute;n efectiva de los importes</li><li>Resoluci&oacute;n amistosa en caso de contestaci&oacute;n o acci&oacute;n contenciosa, pilotada por un despacho de abogados independientes, elegido de com&uacute;n acuerdo</li></ul><div class="ph-out"><b>Entregables</b>Informe de seguimiento de recuperaciones<br>Informe peri&oacute;dico de reembolsos<br>Informe final de resultados<br></div></div>
+        <div class="ph a"><div class="ph-name">Encuadre</div><div class="ph-dur">ASAP</div><div class="ph-bar"></div><ul><li>Recolecci&oacute;n de la documentaci&oacute;n necesaria</li><li>Per&iacute;metro</li><li>Plan de trabajo</li><li>Calendario</li></ul><div class="ph-out"><b>Entregables</b>Listado de documentaci&oacute;n<br>Plan de proyecto y etapas<br></div></div>
+        <div class="ph a"><div class="ph-name">Diagn&oacute;stico</div><div class="ph-dur">2 semanas</div><div class="ph-bar"></div><ul><li>Revisi&oacute;n de las pr&aacute;cticas actuales</li><li>CNAE aplicado</li><li>Tipos AT/EP</li><li>Cotizaciones abonadas</li><li>Pagos delegados de IT</li></ul><div class="ph-out"><b>Entregables</b>Informe de evaluaci&oacute;n jur&iacute;dica y t&eacute;cnica<br>Resumen de riesgos<br></div></div>
+        <div class="ph a"><div class="ph-name">Validaci&oacute;n</div><div class="ph-dur">1 semana</div><div class="ph-bar"></div><ul><li>Determinaci&oacute;n de los cambios adecuados</li><li>C&oacute;digos CNAE apropiados</li><li>Revisi&oacute;n de las ocupaciones</li><li>Detecci&oacute;n de prestaciones de IT no compensadas</li></ul><div class="ph-out"><b>Entregables</b>Informe de an&aacute;lisis de clasificaci&oacute;n y prestaciones de IT<br>Documentaci&oacute;n de justificaci&oacute;n t&eacute;cnica<br></div></div>
+        <div class="ph a"><div class="ph-name">Cuantificaci&oacute;n</div><div class="ph-dur">1 semana</div><div class="ph-bar"></div><ul><li>C&aacute;lculo de las sobrecotizaciones y de los importes recuperables, tanto en AT/EP como en pagos delegados de IT</li></ul><div class="ph-out"><b>Entregables</b>Informe de revisi&oacute;n de cotizaciones<br>Listado de regularizaciones identificadas<br></div></div>
+        <div class="ph b"><div class="ph-name">Regularizaci&oacute;n</div><div class="ph-dur">2 semanas</div><div class="ph-bar"></div><ul><li>Presentaci&oacute;n de las solicitudes y defensa ante los organismos competentes</li></ul><div class="ph-out"><b>Entregables</b>Escritos jur&iacute;dicos listos<br>Informe sobre los procedimientos<br></div></div>
+        <div class="ph b"><div class="ph-name">Recuperaci&oacute;n</div><div class="ph-dur">Seg&uacute;n la administraci&oacute;n</div><div class="ph-bar"></div><ul><li>Seguimiento hasta la recuperaci&oacute;n efectiva de los importes</li><li>Resoluci&oacute;n amistosa en caso de contestaci&oacute;n o acci&oacute;n contenciosa, pilotada por un despacho de abogados independientes, elegido de com&uacute;n acuerdo</li></ul><div class="ph-out"><b>Entregables</b>Informe de seguimiento de recuperaciones<br>Informe peri&oacute;dico de reembolsos<br>Informe final de resultados<br></div></div>
       </div>
       <div class="ph-trans"><strong>Fase transversal.</strong> Gesti&oacute;n integral del proceso, informes peri&oacute;dicos, transparencia y coordinaci&oacute;n entre todos los agentes implicados. Gesti&oacute;n y custodia documental, control de riesgos y cumplimiento normativo.</div>
     </div>
@@ -1885,10 +1884,7 @@
         <div class="oferta-col">
           <div class="fee-note">
             <p>Definición de la noción de "economías generadas"</p>
-            <ol>
-              <li>Todos los abonos o créditos confirmados por la Administración, así como los importes recuperados por Ayming correspondientes a periodos anteriores.</li>
-              <li>Para las regularizaciones iniciadas por Ayming que generan efectos futuros, la remuneración de Ayming estará limitada al equivalente de 2 años de ahorro.</li>
-            </ol>
+            <p class="fee-def">Todos los abonos o créditos confirmados por la Administración, así como los importes recuperados por Ayming correspondientes a periodos anteriores.</p>
           </div>
           <div class="fee-example">
             <p>Por ejemplo: identificamos 1.050 k€ de economías totales para Magic Hotel Group. La facturación de Ayming sería: 500 × 20 % + 500 × 17 % + 50 × 14 % = 100 + 85 + 7 = 192 k€.</p>
@@ -1961,15 +1957,15 @@
           </div>
           <div class="gc-row">
             <div class="gc-ic"><i data-lucide="mail"></i></div>
-            <div class="gc-text">Olivier Meynard<div class="gc-sub">omeynard@ayming.com</div></div>
+            <div class="gc-text"><span>Nicolas Bouskela</span><div class="gc-sub">nbouskela@ayming.com</div></div>
           </div>
           <div class="gc-row">
             <div class="gc-ic"><i data-lucide="map-pin"></i></div>
-            <div class="gc-text">Ayming España<div class="gc-sub">Paseo de la Castellana 91, planta 13, 28046 Madrid</div></div>
+            <div class="gc-text"><span>Ayming España</span><div class="gc-sub">Paseo de la Castellana 91, planta 13, 28046 Madrid</div></div>
           </div>
           <div class="gc-row">
             <div class="gc-ic"><i data-lucide="map-pin"></i></div>
-            <div class="gc-text">Ayming International<div class="gc-sub">114 rue Chaptal, 92300 Levallois-Perret, Francia</div></div>
+            <div class="gc-text"><span>Ayming International</span><div class="gc-sub">114 rue Chaptal, 92300 Levallois-Perret, Francia</div></div>
           </div>
         </div>
     </div>
