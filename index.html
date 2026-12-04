@@ -1,0 +1,1996 @@
+<!-- GÉNÉRÉ par build_deck.py depuis partials/, ne pas éditer à la main -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Revisión de las cotizaciones - Magic Hotel Group</title>
+  <meta name="deck-export-name" content="Ayming x Magic Hotel Group - Propuesta de Revisión de las Cotizaciones">
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+  <!-- CONFIDENCIEL. Réponse à l'appel d'offres de Magic Hotel Group.
+       Ce deck ne doit jamais être déployé sur GitHub Pages ni ajouté au hub.
+       Même règle que work/offers/veille-net-entreprises/laposte/. -->
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://ayming-france.github.io/assets/engine/slides.css">
+  <link rel="stylesheet" href="https://ayming-france.github.io/assets/engine/components.css">
+  <style>
+    /* Bloc local propre à ce deck. À promouvoir dans le moteur si un 2e deck en a besoin. */
+
+    /* Espacement titre/sous-titre : les marges inline resserrees (2-8px) qui collaient
+       le sous-titre au titre ont ete retirees des attributs style (le token moteur
+       .slide-title { margin-bottom: 50px } gouverne desormais). Cette regle remonte
+       le sous-titre sous le titre et retablit un ecart en dessous de lui. */
+    .slide-inner > .slide-title + .content-paragraph { margin-top: -34px; margin-bottom: 36px; }
+    .lead-compact { font-size: var(--font-14); }
+    .lead-tight { font-size: 13.5px; }
+    .equipo-lead { font-size: var(--font-13); }
+    .title-espana { text-align: left; font-size: 32px; }
+    .title-implantacion { font-size: 26px; }
+
+    .rate-compare { display: grid; grid-template-columns: 1fr auto 1fr; gap: var(--space-24); align-items: center; margin-top: var(--space-20); }
+    .rate-box { background: var(--bg-white); border-radius: var(--radius-14); padding: var(--space-22) var(--space-18); text-align: center; box-shadow: 0 6px 22px rgba(var(--blue-dark-rgb), .10); }
+    .rate-box .rate-value { font-size: 2.6rem; font-weight: var(--weight-bold); color: var(--blue-dark); line-height: var(--leading-tight); }
+    .rate-box .rate-label { font-size: .78rem; color: #5a6b78; margin-top: var(--space-8); line-height: 1.35; }
+    .rate-box.office .rate-value { color: var(--gradient-green-end); }
+    .rate-gap { text-align: center; }
+    .rate-gap .gap-value { font-size: 1.6rem; font-weight: var(--weight-bold); color: var(--blue-primary); }
+    .rate-gap .gap-label { font-size: .7rem; color: #5a6b78; text-transform: uppercase; letter-spacing: .05em; }
+    .timeline-thesis { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-28); margin-top: var(--space-26); }
+    .tt-step { text-align: left; }
+    .tt-year { font-size: 2rem; font-weight: var(--weight-bold); color: var(--blue-dark); }
+    .tt-step.gap .tt-year { color: var(--blue-primary); }
+    .tt-bar { height: 6px; border-radius: 3px; background: #e3eef5; margin: var(--space-12) 0 var(--space-14); }
+    .tt-step.covered .tt-bar { background: var(--gradient-green-end); }
+    .tt-step.gap .tt-bar { background: repeating-linear-gradient(90deg,var(--blue-primary) 0 10px,#cfe8f7 10px 20px); }
+    .tt-text { font-size: .85rem; color: #3d4d5a; line-height: 1.55; text-align: left; }
+    .tt-text strong { color: var(--blue-dark); }
+    .kpi-table, .fee-table { width: 100%; border-collapse: collapse; margin-top: var(--space-12); font-size: .82rem; }
+    .kpi-table th, .fee-table th { text-align: left; background: var(--blue-dark); color: var(--bg-white); padding: var(--space-10) var(--space-14); font-weight: var(--weight-semibold); }
+    .kpi-table td, .fee-table td { padding: var(--space-9) var(--space-14); border-bottom: 1px solid #e6eef4; color: #3d4d5a; vertical-align: top; }
+    .req-list { max-width: 1120px; margin: var(--space-20) auto 0; display: flex; flex-direction: column; gap: var(--space-8); }
+    .req-row { display: grid; grid-template-columns: 92px 1fr auto; align-items: center; gap: var(--space-16);
+      background: var(--bg-white); border: 1px solid #e9f0f5; border-radius: var(--radius-lg); padding: var(--space-9) var(--space-16);
+      box-shadow: 0 3px 12px rgba(var(--blue-dark-rgb), .05); }
+    .req-actor { font-size: 10.5px; font-weight: var(--weight-bold); text-transform: uppercase; letter-spacing: .04em;
+      text-align: center; padding: 5px var(--space-4); border-radius: 6px; color: var(--bg-white); }
+    .req-actor.magic { background: var(--blue-dark); }
+    .req-actor.ayming { background: var(--gradient-green-end); }
+    .req-actor.ambos { background: linear-gradient(135deg,var(--blue-primary),var(--gradient-green-end)); }
+    .req-el { font-size: 13.5px; font-weight: var(--weight-bold); color: var(--blue-dark); line-height: var(--leading-snug); text-align: left; }
+    .req-src { font-size: 11.5px; color: #6b7d8a; margin-top: 2px; text-align: left; }
+    .req-time { font-size: 11.5px; color: #3d4d5a; background: #f2f8fc; border-radius: 6px;
+      padding: var(--space-6) var(--space-12); white-space: nowrap; text-align: center; }
+    .kpi-table tr:nth-child(even) td, .fee-table tr:nth-child(even) td { background: #f7fbfd; }
+    .kpi-table td:first-child, .fee-table td:first-child { font-weight: var(--weight-semibold); color: var(--blue-dark); }
+    .fee-table { font-size: .95rem; }
+    .fee-table td:last-child { font-weight: var(--weight-bold); color: var(--blue-primary); text-align: right; }
+    /* Composition en deux colonnes equilibrees plutot que le tableau des
+       scenarios centre en pleine largeur en dessous de tout : chaque colonne
+       empile deux blocs de meme largeur, sommets alignes. */
+    .oferta-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-26); align-items: start; max-width: 1180px; margin: var(--space-10) auto 0; }
+    .oferta-col { display: flex; flex-direction: column; gap: var(--space-16); }
+    .oferta-col > .fee-table { margin-top: 0; }
+    .fee-note { background: var(--blue-dark); color: var(--bg-white); padding: var(--space-20) var(--space-24); border-radius: var(--radius-xl); font-size: .85rem; text-align: left; box-shadow: 0 8px 24px rgba(var(--blue-dark-rgb), .18); }
+    .fee-note p { color: var(--bg-white) !important; font-weight: var(--weight-bold); margin: 0 0 var(--space-8); }
+    .fee-note li { color: #eaf3f9; margin-bottom: var(--space-8); line-height: var(--leading-normal); }
+    .fee-note ol { margin: 0; padding-left: 18px; }
+    .fee-example { background: #f4fbf8; border-left: 4px solid var(--gradient-green-end); padding: var(--space-12) var(--space-18); border-radius: 0 var(--radius-md) var(--radius-md) 0; text-align: left; }
+    .fee-example-label { font-size: .72rem; font-weight: var(--weight-bold); letter-spacing: .06em; text-transform: uppercase; color: var(--gradient-green-end); margin-bottom: var(--space-4); }
+    .fee-example p { font-size: .85rem; color: #3d4d5a; margin: 0; }
+    .scenarios-block { margin: 0; }
+    .scenarios-label { font-size: var(--font-11); font-weight: var(--weight-bold); letter-spacing: .1em; text-transform: uppercase; color: #9aa8b3; margin: 0 0 var(--space-6); text-align: left; }
+    .scenarios-table { width: 100%; border-collapse: collapse; font-size: .8rem; }
+    .scenarios-table th { text-align: left; background: var(--blue-dark); color: var(--bg-white); padding: 7px var(--space-12); font-weight: var(--weight-semibold); }
+    .scenarios-table th:last-child, .scenarios-table td:last-child { text-align: right; }
+    .scenarios-table td { padding: var(--space-6) var(--space-12); border-bottom: 1px solid #e6eef4; color: #3d4d5a; }
+    .scenarios-table tr:nth-child(even) td { background: #f7fbfd; }
+    .scenarios-table td:first-child { font-weight: var(--weight-semibold); color: var(--blue-dark); }
+    .scenarios-table td:last-child { font-weight: var(--weight-bold); color: var(--blue-primary); }
+    .scenarios-caption { margin: var(--space-6) 0 0; font-size: var(--font-11); color: #6b7d8a; text-align: left; }
+    .doc-cols { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-26); margin-top: var(--space-18); text-align: left; }
+    .doc-cols h4 { color: var(--blue-dark); font-size: .95rem; margin-bottom: var(--space-10); }
+    .doc-cols ul { text-align: left; padding-left: var(--space-18); }
+    .doc-cols li { font-size: .85rem; color: #3d4d5a; line-height: var(--leading-relaxed); margin-bottom: 5px; }
+
+    /* Gantt repris du deck arrets-longue-duree, adapte en mois. A promouvoir dans le moteur. */
+    @keyframes ganttBarGrow { from { opacity: 0; transform: scaleX(0); transform-origin: left; } to { opacity: 1; transform: scaleX(1); } }
+    .gantt { width: 100%; max-width: 1150px; margin: var(--space-16) auto 0; box-sizing: border-box; }
+    .gantt-row { display: flex; align-items: center; width: 100%; }
+    .gantt-row-label { width: 70px; flex: 0 0 70px; font-size: var(--font-11); color: #888; padding-right: var(--space-8); }
+    .gantt-months-grid { flex: 1 1 auto; display: grid; grid-template-columns: repeat(5, 1fr); }
+    .gantt-months-grid span { text-align: center; font-size: var(--font-12); font-weight: var(--weight-bold); color: var(--bg-white);
+      background: #1a68a8; padding: var(--space-9) 0; letter-spacing: .06em; }
+    .gantt-months-grid span:nth-child(1) { background: #4a90d9; }
+    .gantt-months-grid span:nth-child(2) { background: #2f7ec2; }
+    .gantt-months-grid span:nth-child(3) { background: #1a68a8; }
+    .gantt-months-grid span:nth-child(4) { background: #0a548c; }
+    .gantt-months-grid span:nth-child(5) { background: var(--blue-dark); }
+    .gantt-months-grid span:first-child { border-radius: var(--radius-md) 0 0 0; }
+    .gantt-months-grid span:last-child { border-radius: 0 var(--radius-md) 0 0; }
+    .gantt-phase { display: flex; align-items: flex-start; padding-top: var(--space-10); width: 100%; }
+    .gantt-phase-spacer { width: 70px; flex: 0 0 70px; font-size: var(--font-11); color: #8a99a5; padding-top: var(--space-4); }
+    .gantt-track { flex: 1 1 auto; position: relative; height: 70px; min-width: 0; border-top: 1px solid #eef3f7; }
+    .gantt-bar { position: absolute; top: var(--space-9); height: 5px; border-radius: 3px; opacity: 0; }
+    .gantt-bar::before, .gantt-bar::after { content: ''; position: absolute; top: 50%; transform: translateY(-50%);
+      width: 9px; height: 9px; border-radius: var(--radius-circle); }
+    .gantt-bar::before { left: -4px; } .gantt-bar::after { right: -4px; }
+    .gantt-bar.bar-1, .gantt-bar.bar-1::before, .gantt-bar.bar-1::after { background: #4a90d9; }
+    .gantt-bar.bar-2, .gantt-bar.bar-2::before, .gantt-bar.bar-2::after { background: #4a90d9; }
+    .gantt-bar.bar-3, .gantt-bar.bar-3::before, .gantt-bar.bar-3::after { background: var(--gradient-green-end); }
+    .gantt-bar.bar-4, .gantt-bar.bar-4::before, .gantt-bar.bar-4::after { background: var(--blue-dark); }
+    .gantt-bar.bar-5 { background: var(--blue-dark); }
+    .gantt-bar.bar-5::before { background: var(--blue-dark); }
+    .gantt-bar.bar-5::after { background: transparent; width: 0; height: 0; right: -7px;
+      border-top: 6px solid transparent; border-bottom: 6px solid transparent; border-left: 9px solid var(--blue-dark); border-radius: 0; }
+    .gantt-label { position: absolute; top: var(--space-24); font-size: var(--font-12); color: #3d4d5a; line-height: 1.45; opacity: 0; text-align: left; }
+    .gantt-label strong { color: var(--blue-dark); font-weight: var(--weight-bold); }
+    .slide.active .gantt-bar { animation: ganttBarGrow .5s cubic-bezier(.22,1,.36,1) forwards; }
+    .slide.active .gantt-bar.bar-1 { animation-delay: .30s; } .slide.active .gantt-label.lbl-1 { animation: ganttBarGrow .4s ease .40s forwards; }
+    .slide.active .gantt-bar.bar-2 { animation-delay: .50s; } .slide.active .gantt-label.lbl-2 { animation: ganttBarGrow .4s ease .60s forwards; }
+    .slide.active .gantt-bar.bar-3 { animation-delay: .70s; } .slide.active .gantt-label.lbl-3 { animation: ganttBarGrow .4s ease .80s forwards; }
+    .slide.active .gantt-bar.bar-4 { animation-delay: .90s; } .slide.active .gantt-label.lbl-4 { animation: ganttBarGrow .4s ease 1.0s forwards; }
+    .slide.active .gantt-bar.bar-5 { animation-delay: 1.1s; } .slide.active .gantt-label.lbl-5 { animation: ganttBarGrow .4s ease 1.2s forwards; }
+    /* Diviseur de section, base sur .slide.closing du moteur */
+    .cover .divider-eyebrow { margin-bottom: var(--space-8); color: rgba(255,255,255,.8); }
+    .divider-eyebrow { font-size: var(--font-13); letter-spacing: .22em; text-transform: uppercase;
+      color: rgba(255,255,255,.75); font-weight: var(--weight-bold); margin-bottom: var(--space-14); }
+
+    /* Chevrons repris du gabarit Acciline (pre requis, acteurs, methode, livrables). */
+    .chev-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-8); width: 100%; max-width: 1180px; margin: var(--space-6) auto 0; }
+    .slide[data-chapter^="metodo-"] .slide-title { margin-top: var(--space-8); }
+    .slide[data-chapter^="metodo-"] .chev-row { margin-top: var(--space-34); }
+    .chev { position: relative; background: var(--blue-primary); color: var(--bg-white); padding: 13px var(--space-10) 13px var(--space-22);
+      text-align: center; font-weight: var(--weight-bold); font-size: var(--font-13); letter-spacing: .01em; white-space: nowrap;
+      clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 50%, calc(100% - 20px) 100%, 0 100%, 20px 50%); }
+    .chev.chev-first { background: #eef3f7; color: #5a6b78;
+      clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 50%, calc(100% - 20px) 100%, 0 100%); }
+    .chev-cols { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-8); width: 100%; max-width: 1180px; margin: var(--space-18) auto 0; }
+    .chev-cols.four-steps { min-height: 140px; }
+    .chev-col { padding: 0 var(--space-14); border-left: 1px solid #e3ecf2; text-align: left; }
+    .chev-col:first-child { border-left: none; }
+    .chev-col h5 { font-size: 12.5px; font-weight: var(--weight-bold); color: var(--blue-dark); margin: 0 0 var(--space-8); }
+    .chev-col ul { list-style: none; padding: 0; margin: 0; }
+    .chev-col li { position: relative; padding-left: var(--space-14); margin-bottom: 7px;
+      font-size: 12.5px; line-height: var(--leading-normal); color: #3d4d5a; text-align: left; }
+    .chev-col li::before { content: ''; position: absolute; left: 0; top: 7px;
+      width: 5px; height: 5px; border-radius: var(--radius-circle); background: var(--gradient-green-end); }
+    .wp-tag { display: inline-block; background: var(--blue-dark); color: var(--bg-white); font-size: var(--font-11);
+      font-weight: var(--weight-bold); letter-spacing: .08em; padding: var(--space-4) var(--space-10); border-radius: 4px; margin-bottom: var(--space-10); }
+
+    /* Una solucion ideal, gabarit type Manpower : titre en haut a gauche, grille 2 colonnes x 3
+       lignes icone+texte a gauche, photo plein cadre sur les 38% de droite.
+       La photo est une enfant directe de la section, posee en absolu contre ses bords : elle ne
+       passe pas par fitSlide, donc elle touche le bord droit quel que soit l'ecran. Quand elle
+       vivait dans la grille, le bord dependait du facteur d'echelle (bande blanche a 1920px) et
+       la hauteur forcee a 100% cachait le debordement du texte a fitSlide, qui le laissait
+       passer sous le bandeau sur un portable. */
+    .slide[data-chapter="valeur"] .slide-inner { max-width: none; width: min(50%, 720px); margin: 0 auto 0 max(0px, calc(30% - min(25%, 360px) - 40px)); }
+    .uis-main { text-align: left; }
+    .uis-title { text-align: left; margin: 0 0 var(--space-20); }
+    .uis-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-22) 30px; }
+    .uis-item { text-align: left; }
+    .uis-ic { width: 58px; height: 58px; border-radius: var(--radius-circle); background: #e9f5fc;
+      display: flex; align-items: center; justify-content: center; margin-bottom: var(--space-10); }
+    .uis-ic svg { width: 26px; height: 26px; color: var(--blue-primary); }
+    .uis-item p { font-size: 13.5px; line-height: var(--leading-normal); color: #3d4d5a; margin: 0; }
+    .uis-photo { position: absolute; top: 0; right: 0; bottom: var(--banner-h); width: 38%; overflow: hidden; }
+    .uis-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; display: block; }
+
+    /* Cartes numerotees, reprises du gabarit de l'equipe (slide 4 du draft V1). */
+    .num-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-26); margin-top: var(--space-8); }
+    .num-card { background: var(--bg-white); border: 1px solid #e9f0f5; border-radius: var(--radius-xl);
+      padding: var(--space-24) var(--space-22) var(--space-20); box-shadow: 0 6px 24px rgba(var(--blue-dark-rgb), .06); text-align: left; }
+    .num-head { display: flex; align-items: center; gap: var(--space-10); margin-bottom: var(--space-18); }
+    .num-head .rule { flex: 1 1 auto; height: 1px; background: #dbe7ef; }
+    .num-badge { width: 26px; height: 26px; border-radius: var(--radius-circle); flex-shrink: 0;
+      display: flex; align-items: center; justify-content: center;
+      color: var(--bg-white); font-size: var(--font-13); font-weight: var(--weight-bold); }
+    .num-title { font-size: var(--font-14); font-weight: var(--weight-bold); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+    .num-card.c1 .num-badge { background: var(--blue-primary); } .num-card.c1 .num-title { color: var(--blue-primary); }
+    .num-card.c2 .num-badge { background: var(--gradient-green-end); } .num-card.c2 .num-title { color: var(--gradient-green-end); }
+    .num-card.c3 .num-badge { background: var(--blue-dark); } .num-card.c3 .num-title { color: var(--blue-dark); }
+    .num-item { font-size: 13.5px; line-height: 1.55; color: #3d4d5a; padding: var(--space-12) 0; text-align: left; }
+    .num-item + .num-item { border-top: 1px solid #eef4f8; }
+    .num-item strong { color: var(--blue-dark); font-weight: var(--weight-bold); }
+
+    /* Cartes equipo v2 : nom + role a gauche, photo ronde a droite (bord de carte), puces a completer en dessous. */
+    .equipo-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-12) var(--space-16); width: 100%; max-width: 1210px; margin: var(--space-10) auto 0; }
+    .equipo-card { background: var(--bg-white); border: 1px solid #e9f0f5; border-radius: var(--radius-14); padding: var(--space-12) var(--space-14) 13px;
+      box-shadow: 0 6px 20px rgba(var(--blue-dark-rgb), .06); }
+    .equipo-head { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--space-8); margin-bottom: 7px; }
+    .equipo-name { font-size: 17px; font-weight: var(--weight-bold); color: var(--blue-dark); line-height: 1.22; }
+    .equipo-role { font-size: var(--font-13); font-style: italic; color: #5a6b78; margin-top: 3px; line-height: 1.25; }
+    .equipo-photo { width: 68px; height: 68px; border-radius: var(--radius-circle); overflow: hidden; flex-shrink: 0; background: #eef4f8; }
+    .equipo-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; filter: grayscale(1); display: block; }
+    .equipo-icon { width: 68px; height: 68px; border-radius: var(--radius-circle); flex-shrink: 0; display: flex; align-items: center;
+      justify-content: center; background: linear-gradient(135deg,var(--blue-primary),var(--gradient-green-end)); }
+    .equipo-icon svg { width: 32px; height: 32px; color: var(--bg-white); }
+    .equipo-bullets { margin: 0; padding-left: 15px; text-align: left; }
+    .equipo-bullets li { font-size: 12.5px; line-height: 1.35; color: #3f4c56; margin-bottom: 3px; }
+    .equipo-bullets li:last-child { margin-bottom: 0; }
+    .por-completar { display: inline-block; background: #e9f5fc; color: var(--blue-primary); font-size: 9px; font-weight: var(--weight-bold);
+      text-transform: uppercase; letter-spacing: .03em; border-radius: 999px; padding: 1px 7px; }
+
+    .geo-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: var(--space-12); max-width: 1080px; margin: var(--space-22) auto 0; }
+    .geo-item { background: var(--bg-white); border: 1px solid #e9f0f5; border-radius: var(--radius-lg); padding: var(--space-14) var(--space-8);
+      text-align: center; font-size: var(--font-13); font-weight: var(--weight-semibold); color: var(--blue-dark); box-shadow: 0 4px 14px rgba(var(--blue-dark-rgb), .05); }
+    .geo-item.home { background: linear-gradient(135deg,var(--blue-primary),var(--gradient-green-end)); color: var(--bg-white); border-color: transparent; }
+    .geo-region { grid-column: 1 / -1; font-size: var(--font-11); font-weight: var(--weight-bold); letter-spacing: .16em;
+      text-transform: uppercase; color: #9aa8b3; text-align: left; margin-top: var(--space-6); }
+
+    /* Deux domaines d'etude. Composant local, pas de grosse boite d'icone vide. */
+    .area-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-22); align-items: stretch;
+      max-width: 1180px; margin: var(--space-14) auto 0; }
+    .area-card { background: var(--bg-white); border: 1px solid #e9f0f5; border-radius: 18px; padding: var(--space-22) var(--space-24) var(--space-20);
+      box-shadow: 0 8px 28px rgba(var(--blue-dark-rgb), .07); display: flex; flex-direction: column; text-align: left; }
+    .area-head { display: flex; align-items: center; gap: var(--space-12); margin-bottom: var(--space-12); }
+    .area-chip { width: 40px; height: 40px; border-radius: 11px; flex-shrink: 0;
+      background: linear-gradient(135deg,#e6f4fb,#e4f6ef); display: flex; align-items: center; justify-content: center; }
+    .area-chip svg { width: 21px; height: 21px; color: var(--blue-primary); }
+    .area-num { font-size: var(--font-11); font-weight: var(--weight-bold); letter-spacing: .16em; text-transform: uppercase; color: #9aa8b3; }
+    .area-title { font-size: 19px; font-weight: var(--weight-bold); color: var(--blue-dark); line-height: 1.2; }
+    .area-lead { font-size: 13.5px; color: #4a5b68; line-height: 1.55; margin: 0 0 var(--space-14); text-align: left; }
+    .area-lead.area-lead-emphasis { font-size: 14.5px; }
+    .area-lead strong { color: var(--blue-dark); }
+    .area-card { border-top: 3px solid var(--blue-primary); }
+    .area-card.green { border-top-color: var(--gradient-green-end); }
+    .area-card.green .area-chip svg { color: var(--gradient-green-end); }
+    /* En-tete workflow : badge numerote, titre, icone distincte par aire. */
+    .area-head { padding-bottom: var(--space-14); border-bottom: 1px solid #eef3f7; }
+    .area-badge { width: 44px; height: 44px; border-radius: var(--radius-circle); flex-shrink: 0;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 21px; font-weight: var(--weight-black); color: var(--bg-white); box-shadow: 0 6px 16px rgba(var(--blue-dark-rgb), .16); }
+    .area-badge.b1 { background: linear-gradient(135deg,#12aeea,#1a7fc2); }
+    .area-badge.b2 { background: linear-gradient(135deg,#12c19b,#0a9b74); }
+    .area-htext { flex: 1; min-width: 0; }
+    .area-ic { width: 40px; height: 40px; border-radius: 11px; flex-shrink: 0;
+      display: flex; align-items: center; justify-content: center; }
+    .area-ic svg { width: 22px; height: 22px; }
+    .area-card .area-ic { background: #e9f5fc; }
+    .area-card .area-ic svg { color: var(--blue-primary); }
+    .area-card.green .area-ic { background: #e4f6ef; }
+    .area-card.green .area-ic svg { color: var(--gradient-green-end); }
+    .area-card.green .area-num { color: #6aa08f; }
+    /* Les barres de jours ne tiennent pas sur un tiers de largeur : liste compacte a la place. */
+    .dl { margin-top: 2px; }
+    .dl-lab { display: flex; align-items: center; gap: var(--space-6); font-size: 10.5px; font-weight: var(--weight-bold);
+      letter-spacing: .06em; text-transform: uppercase; color: #9aa8b3; margin: 0 0 var(--space-6); }
+    .dl-lab.sep { margin-top: var(--space-12); }
+    .dl-lab i, .dl-lab svg { width: 13px; height: 13px; }
+    .dl-row { display: grid; grid-template-columns: auto 1fr; gap: var(--space-8); align-items: baseline;
+      padding: var(--space-6) var(--space-8); border-radius: 6px; background: #f4f8fb; margin-bottom: 5px; }
+    .dl-row.on { background: linear-gradient(90deg,#e6f4fb,#e4f6ef); }
+    .dl-d { font-size: var(--font-11); font-weight: var(--weight-bold); color: var(--blue-dark); }
+    .dl-w { font-size: var(--font-11); color: #4a5b68; line-height: 1.35; text-align: left; }
+    .dl-of { color: #9aa8b3; font-size: 9.5px; font-weight: 400; }
+    .area-foot { margin-top: var(--space-20); padding-top: 0; }
+    /* comparaison de taux */
+    .rc { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: var(--space-14);
+      background: #f7fbfd; border-radius: var(--radius-14); padding: var(--space-16) var(--space-14); }
+    .rc-box { text-align: center; }
+    .rc-val { font-size: 2.1rem; font-weight: var(--weight-bold); color: var(--blue-dark); line-height: var(--leading-tight); }
+    .rc-box.office .rc-val { color: var(--gradient-green-end); }
+    .rc-lab { font-size: var(--font-11); color: #6b7d8a; margin-top: var(--space-6); line-height: 1.35; }
+    .rc-gap { text-align: center; }
+    .rc-gap b { display: block; font-size: 1.05rem; color: var(--blue-primary); font-weight: var(--weight-bold); }
+    .rc-gap span { font-size: var(--font-10); text-transform: uppercase; letter-spacing: .1em; color: #9aa8b3; }
+    /* echelle des jours */
+    .ds-row { margin-bottom: var(--space-12); }
+    .ds-lab { font-size: var(--font-11); font-weight: var(--weight-bold); letter-spacing: .06em; text-transform: uppercase;
+      color: #6b7d8a; margin-bottom: 5px; display: flex; align-items: center; gap: 7px; }
+    .ds-lab i, .ds-lab svg { width: 14px; height: 14px; }
+    .dayscale { display: grid; grid-template-columns: 4fr 6fr 7fr 7fr; gap: 5px; }
+    .dayscale.at { grid-template-columns: 4fr 20fr; }
+    .ds-seg { border-radius: var(--radius-md); padding: var(--space-8) 11px; text-align: left; min-height: 48px;
+      display: flex; flex-direction: column; justify-content: center; }
+    .ds-seg .ds-d { font-size: var(--font-12); font-weight: var(--weight-bold); color: var(--blue-dark); }
+    .ds-seg .ds-w { font-size: var(--font-10); margin-top: 2px; line-height: var(--leading-snug); color: #5a6b78; white-space: nowrap; }
+    .ds-seg.cp { background: #eef3f7; }
+    .ds-seg.sr { background: #e3f5ec; }
+    .ds-seg.sr .ds-w { color: #0a7d5f; }
+    .ds-foot { font-size: 10.5px; color: #9aa8b3; margin-top: var(--space-8); text-align: left; }
+    .imp-cap { font-size: var(--font-11); font-weight: var(--weight-bold); letter-spacing: .04em; text-transform: uppercase; color: #9aa8b3; margin-bottom: var(--space-8); }
+    .imp2 { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-10); }
+    .imp2-card { background: #f7fbfd; border-radius: 10px; padding: 11px 13px; text-align: left; }
+    .imp2-when { font-size: var(--font-10); font-weight: var(--weight-bold); text-transform: uppercase; letter-spacing: .06em; color: #9aa8b3; margin-bottom: var(--space-6); }
+    .imp2-rates { display: flex; align-items: baseline; gap: var(--space-8); }
+    .imp2-rates b { font-size: 22px; font-weight: var(--weight-bold); color: var(--blue-dark); line-height: var(--leading-tight); }
+    .imp2-rates .to { color: var(--blue-primary); font-weight: var(--weight-bold); font-size: var(--font-14); }
+    .imp2-sub { font-size: 10.5px; color: #6b7d8a; margin-top: var(--space-6); line-height: 1.35; }
+    .imp2.rate-single { grid-template-columns: 1fr; }
+    .imp2.rate-single .imp2-card { padding: 9px 12px; }
+    .imp2.rate-single .rate-row { display: flex; align-items: flex-start; justify-content: center; gap: 18px; text-align: center; }
+    .imp2.rate-single .imp2-rates { justify-content: center; }
+    .imp2.rate-single .to { font-size: 22px; margin-top: 2px; }
+    .imp2.rate-single .rate-mid { font-size: 24px; }
+    .imp2.rate-single .imp2-note { text-align: center; margin-top: 10px; }
+    .ds-0 { background: #eef3f7; color: #8a99a5; }
+    .ds-1 { background: #dbe9f4; color: #23628f; }
+    .ds-2 { background: #bfe3f6; color: #0b5d86; }
+    .ds-3 { background: linear-gradient(90deg,var(--blue-primary),var(--gradient-green-end)); color: var(--bg-white); }
+    .link-band { max-width: 1180px; margin: var(--space-16) auto 0; display: flex; align-items: center; gap: var(--space-16);
+      background: linear-gradient(90deg, rgba(var(--blue-primary-rgb), .08), rgba(var(--gradient-green-end-rgb), .08));
+      border-left: 4px solid var(--gradient-green-end); border-radius: 0 var(--radius-lg) var(--radius-lg) 0; padding: var(--space-14) var(--space-18); }
+    .link-band i, .link-band svg { width: 26px; height: 26px; color: var(--gradient-green-end); flex-shrink: 0; }
+    .link-band p { margin: 0; font-size: var(--font-13); color: #3d4d5a; line-height: var(--leading-normal); text-align: left; }
+    .link-band strong { color: var(--blue-dark); }
+    /* Area 2 porte deux questions distinctes : l'avance, puis la disparition de la clave. */
+    /* Trois graphiques cote a cote dans Area 2 : deux echelles de jours et un versus. */
+    .g3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: var(--space-12); margin-top: var(--space-4); }
+    .g3-col { min-width: 0; }
+    .dl-sub { font-size: var(--font-10); color: #9aa8b3; margin: -2px 0 7px; line-height: var(--leading-snug); text-align: left; }
+    .g3-key { display: flex; flex-wrap: wrap; gap: var(--space-6) var(--space-18); margin-top: var(--space-14); }
+    .g3-key .k { display: flex; align-items: center; gap: var(--space-6); font-size: var(--font-11); color: #6b7d8a; }
+    .g3-key .k.dim { color: #9aa8b3; }
+    .g3-key b { color: var(--blue-dark); font-weight: var(--weight-bold); }
+    .g3-key .sw { width: 11px; height: 11px; border-radius: 3px; background: #f4f8fb;
+      border: 1px solid #e3ecf2; flex-shrink: 0; }
+    .g3-key .sw.on { background: #e3f5ec; border-color: #bfe6d4; }
+    .dl-note { font-size: var(--font-10); color: #9aa8b3; line-height: 1.35; text-align: left; margin-top: 7px; }
+    .g3-foot { margin: var(--space-10) 0 0; font-size: var(--font-11); color: #9aa8b3; text-align: left; }
+    .vs { display: flex; flex-direction: column; gap: 5px; }
+    .vs-box { background: #f4f8fb; border-radius: 6px; padding: 7px var(--space-9); }
+    .vs-box b { display: block; font-size: 1.35rem; font-weight: var(--weight-bold); color: var(--blue-dark); line-height: 1.05; }
+    .vs-box.office b { color: var(--gradient-green-end); }
+    .vs-box span { display: block; font-size: 10.5px; color: #6b7d8a; margin-top: 2px; line-height: var(--leading-snug); }
+    .vs-gap { font-size: var(--font-11); font-weight: var(--weight-bold); color: var(--blue-primary); text-align: center; }
+    .ds-note { font-size: var(--font-12); color: #4a5b68; line-height: var(--leading-normal); text-align: left; }
+    .ds-note strong { color: var(--blue-dark); }
+
+    /* Planning en phases, contenu repris mot pour mot de la slide 11 du draft. */
+    .ph-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: var(--space-10); max-width: 1220px; margin: var(--space-16) auto 0; }
+    /* Bandes de phase, meme grille que .ph-grid : Fase A couvre A1 a A4, Fase B couvre B5 et B6.
+       Meme motif que la slide relais du deck performance marketing (trait puis libelle). */
+    .ph-zones { display: grid; grid-template-columns: repeat(6, 1fr); gap: var(--space-10);
+      width: 100%; max-width: 1220px; margin: var(--space-18) auto 0; text-align: left; }
+    .phz-a { grid-column: 1 / span 4; }
+    .phz-b { grid-column: 5 / span 2; }
+    .phz-line { display: block; height: 3px; border-radius: 2px; }
+    .phz-a .phz-line { background: var(--blue-primary); }
+    .phz-b .phz-line { background: var(--gradient-green-end); }
+    .phz-label { display: block; margin-top: var(--space-9); font-size: var(--font-12); font-weight: var(--weight-black);
+      letter-spacing: 1.3px; text-transform: uppercase; }
+    .phz-a .phz-label { color: var(--blue-primary); }
+    .phz-b .phz-label { color: var(--gradient-green-end); }
+    /* Nom descriptif accole a "Fase A/B", plus leger que le label pour rester au
+       second plan visuel. */
+    .phz-name { font-weight: 500; letter-spacing: normal; text-transform: none; }
+    .phz-sub { display: block; margin-top: 2px; font-size: 11.5px; color: #6b7d8a; line-height: 1.35; }
+    /* grille a rangees fixes : la liste absorbe le mou, donc les blocs Entregables
+       demarrent tous a la meme hauteur d'une carte a l'autre. */
+    .ph { background: var(--bg-white); border: 1px solid #e9f0f5; border-radius: var(--radius-lg); padding: var(--space-14) var(--space-12);
+      display: grid; grid-template-rows: auto auto auto auto 1fr auto;
+      box-shadow: 0 4px 16px rgba(var(--blue-dark-rgb), .06); }
+    .ph-tag { font-size: var(--font-10); font-weight: var(--weight-bold); letter-spacing: .12em; text-transform: uppercase; color: #9aa8b3; }
+    .ph-name { font-size: var(--font-15); font-weight: var(--weight-bold); color: var(--blue-dark); margin: 2px 0 1px; line-height: 1.15; }
+    .ph-dur { font-size: var(--font-11); color: var(--blue-primary); font-weight: var(--weight-semibold); margin-bottom: var(--space-9); }
+    .ph-bar { height: 4px; border-radius: 2px; margin-bottom: var(--space-10); }
+    .ph.a .ph-bar { background: var(--blue-primary); } .ph.b .ph-bar { background: var(--gradient-green-end); }
+    .ph ul { list-style: none; padding: 0; margin: 0 0 var(--space-8); }
+    .ph li { font-size: var(--font-11); color: #4a5b68; line-height: 1.45; padding-left: var(--space-10); position: relative; margin-bottom: var(--space-4); text-align: left; }
+    .ph li::before { content: ''; position: absolute; left: 0; top: var(--space-6); width: 4px; height: 4px; border-radius: var(--radius-circle); background: var(--gradient-green-end); }
+    .ph-out { border-top: 1px solid #eef4f8; padding-top: var(--space-8); margin-top: var(--space-8); min-height: 84px; font-size: 10.5px; color: #6b7d8a; line-height: 1.4; text-align: left; }
+    .ph-out b { display: block; color: var(--blue-dark); font-size: var(--font-10); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 3px; }
+    .ph-trans { max-width: 1220px; margin: var(--space-14) auto 0; background: #f2f9fd; border-left: 4px solid var(--blue-primary);
+      border-radius: 0 10px 10px 0; padding: var(--space-12) var(--space-16); font-size: var(--font-12); color: #3d4d5a; text-align: left; }
+    @keyframes phFadeIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    .slide[data-chapter="planning"] .phz,
+    .slide[data-chapter="planning"] .ph,
+    .slide[data-chapter="planning"] .ph-trans { opacity: 0; }
+    .slide[data-chapter="planning"].active .phz,
+    .slide[data-chapter="planning"].active .ph,
+    .slide[data-chapter="planning"].active .ph-trans { animation: phFadeIn .5s cubic-bezier(.22,1,.36,1) forwards; }
+    .slide[data-chapter="planning"].active .phz-a { animation-delay: .05s; }
+    .slide[data-chapter="planning"].active .ph:nth-child(1) { animation-delay: .15s; }
+    .slide[data-chapter="planning"].active .ph:nth-child(2) { animation-delay: .27s; }
+    .slide[data-chapter="planning"].active .ph:nth-child(3) { animation-delay: .39s; }
+    .slide[data-chapter="planning"].active .ph:nth-child(4) { animation-delay: .51s; }
+    .slide[data-chapter="planning"].active .phz-b { animation-delay: .65s; }
+    .slide[data-chapter="planning"].active .ph:nth-child(5) { animation-delay: .78s; }
+    .slide[data-chapter="planning"].active .ph:nth-child(6) { animation-delay: .9s; }
+    .slide[data-chapter="planning"].active .ph-trans { animation-delay: 1.05s; }
+
+    /* Parcours de la donnee. Composant propre a cette slide, pas une n-ieme grille d'icones. */
+    .flow { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr auto 1fr; align-items: stretch;
+      gap: 0; max-width: 1200px; margin: var(--space-18) auto 0; }
+    .flow-step { background: var(--bg-white); border: 1px solid #e9f0f5; border-radius: var(--radius-14); padding: var(--space-16) var(--space-16) var(--space-14);
+      box-shadow: 0 6px 20px rgba(var(--blue-dark-rgb), .06); display: flex; flex-direction: column; text-align: left; }
+    .flow-step .fs-n { font-size: var(--font-10); font-weight: var(--weight-bold); letter-spacing: .14em; text-transform: uppercase; color: #9aa8b3; }
+    .flow-step h4 { font-size: var(--font-15); color: var(--blue-dark); margin: 3px 0 7px; }
+    .flow-step p { font-size: var(--font-12); color: #4a5b68; line-height: var(--leading-normal); margin: 0; text-align: left; }
+    .flow-lock { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 0 var(--space-10); }
+    .flow-lock i, .flow-lock svg { width: 18px; height: 18px; color: var(--gradient-green-end); }
+    .flow-lock span { font-size: 9.5px; color: #6b7d8a; text-align: center; margin-top: var(--space-4); max-width: 92px; line-height: var(--leading-snug); }
+    .cert-band { display: flex; align-items: center; justify-content: center; gap: 30px;
+      max-width: 1200px; margin: var(--space-22) auto 0; padding-top: var(--space-16); border-top: 1px solid #eef4f8; }
+    .cert-band img { height: 54px; width: auto; }
+    .cert-band .cb-txt { font-size: var(--font-12); color: #6b7d8a; max-width: 330px; text-align: left; line-height: var(--leading-normal); }
+
+    /* Retos, lignes empilees. Volontairement different des grilles de cartes du deck. */
+
+
+    /* Le moteur donne 100vw au hero de l'introduction, largeur qui ne suit pas
+       l'echelle appliquee par fitSlide : le visuel finit en retrait. Correctif local,
+       en attendant le fix moteur deja inscrit au HANDOFF. */
+    .slide.slide-introduction { padding: 0; }
+    .slide-introduction .slide-inner { padding-left: 0; padding-right: 0; max-width: none; }
+    .slide-introduction .intro-hero { width: 100%; max-width: none; margin-left: 0; margin-right: 0; }
+
+    /* fitSlide recentre le slide-inner en reservant 16px de marge par rapport au
+       viewport, mais le slide part deja decale de 20px a droite par le nav-collapsed
+       du moteur. Cote droit, la marge tombe pile sur ces 16px ; cote gauche l'ecart
+       cumule les deux (2x20+16=56px, verifie a la mesure). On etire le hero de 42px
+       vers la gauche pour ramener les deux bords pres du meme 16px, sans toucher le moteur. */
+    .slide-introduction .intro-hero { margin-left: -42px; width: calc(100% + 42px); }
+
+    /* Cinquieme statistique ajoutee a la bande : le padding fixe (70px) et la taille
+       de chiffre (48px) du moteur, pensees pour 4 cartes, deborderaient a 1280px
+       avec une 5e. Resserre localement, sans toucher la regle partagee. */
+    .slide-introduction .intro-stat-card { padding: var(--space-16) var(--space-24); }
+    .slide-introduction .intro-stat-number { font-size: 34px; }
+
+    /* Indice, slide 2 del draft V1. */
+    .toc { max-width: 940px; margin: var(--space-10) auto 0; display: flex; flex-direction: column; gap: var(--space-9); }
+    .toc-row { display: grid; grid-template-columns: 72px 1fr; align-items: center; gap: var(--space-18);
+      background: var(--bg-white); border: 1px solid #e9f0f5; border-radius: var(--radius-lg); padding: 11px var(--space-18) 11px var(--space-14);
+      box-shadow: 0 5px 18px rgba(var(--blue-dark-rgb), .05); }
+    .toc-num { font-size: 26px; font-weight: var(--weight-bold); color: var(--blue-primary); text-align: center; line-height: var(--leading-tight); }
+    .toc-body { text-align: left; }
+    .toc-body h4 { font-size: var(--font-16); color: var(--blue-dark); margin: 0 0 2px; text-align: left; }
+    .toc-body p { margin: 0; font-size: 12.5px; color: #5a6b78; line-height: 1.45; text-align: left; }
+
+    /* Resumen ejecutivo, seccion 1 del pliego. */
+    .exec { display: grid; grid-template-columns: 1.25fr 1fr; gap: var(--space-22); max-width: 1200px; margin: var(--space-8) auto 0; align-items: start; }
+    .exec-main { background: var(--bg-white); border: 1px solid #e9f0f5; border-radius: var(--radius-xl); padding: var(--space-20) var(--space-24);
+      box-shadow: 0 6px 22px rgba(var(--blue-dark-rgb), .06); text-align: left; }
+    .exec-main h4 { font-size: var(--font-11); font-weight: var(--weight-bold); letter-spacing: .14em; text-transform: uppercase; color: #9aa8b3; margin: 0 0 var(--space-6); }
+    .exec-main h4 + p { margin: 0 0 var(--space-16); }
+    .exec-main p { font-size: 13.5px; color: #3d4d5a; line-height: var(--leading-relaxed); text-align: left; }
+    .exec-main p strong { color: var(--blue-dark); }
+    .exec-side { display: flex; flex-direction: column; gap: var(--space-12); }
+    .exec-card { flex: 1 1 0; display: flex; gap: var(--space-12); align-items: flex-start; background: #f7fbfd; border-left: 4px solid var(--gradient-green-end);
+      border-radius: 0 var(--radius-lg) var(--radius-lg) 0; padding: var(--space-12) var(--space-16); text-align: left; }
+    .exec-card:nth-child(2) { border-left-color: var(--blue-primary); }
+    .exec-card:nth-child(3) { border-left-color: var(--blue-dark); }
+    .exec-card i, .exec-card svg { width: 20px; height: 20px; color: var(--blue-dark); flex-shrink: 0; margin-top: 2px; }
+    .exec-card b { display: block; font-size: 13.5px; color: var(--blue-dark); margin-bottom: 3px; }
+    .exec-card span { font-size: var(--font-12); color: #4a5b68; line-height: var(--leading-normal); }
+
+    /* Metodologia, slides 7 y 8 del draft V1. Chevron inicial azul, borde izquierdo recto. */
+    .chev.chev-start { clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 50%, calc(100% - 20px) 100%, 0 100%); }
+    .chev-cols.four-steps .chev-col li { font-size: var(--font-13); }
+    .chev-row.green .chev { background: var(--gradient-green-end); }
+    .chev-cols.green .chev-col li::before { background: var(--blue-primary); }
+    .doc-band.green h4 { color: var(--gradient-green-end); }
+    .doc-band.green h4 i, .doc-band.green h4 svg { color: var(--gradient-green-end); }
+    /* La bande documents respire sous les quatre etapes plutot que de les toucher.
+       margin-top:auto ne sert a rien ici, .slide-inner fait la hauteur de son contenu. */
+    [data-chapter="metodo-1"] .doc-band,
+    [data-chapter="metodo-2"] .doc-band { margin-top: 46px; min-height: 152px; }
+    .doc-band { max-width: 1180px; margin: var(--space-16) auto 0; background: #f7fbfd; border-radius: var(--radius-lg); padding: var(--space-12) var(--space-18) var(--space-8); text-align: left; }
+    .doc-band h4 { display: flex; align-items: center; gap: var(--space-8); font-size: var(--font-13); color: var(--blue-dark); margin: 0; }
+    .doc-band h4 i, .doc-band h4 svg { width: 16px; height: 16px; color: var(--gradient-green-end); }
+    .doc-band .doc-cols { gap: var(--space-10) 30px; }
+    .doc-band .doc-cols li { font-size: 12.5px; margin-bottom: 3px; }
+    .ms-split { display: grid; grid-template-columns: 1.45fr 1fr; gap: var(--space-24); max-width: 1200px; margin: var(--space-8) auto 0; align-items: stretch; }
+    .ms-steps { display: flex; flex-direction: column; gap: var(--space-10); }
+    .ms-step { display: grid; grid-template-columns: 34px 1fr; gap: var(--space-14); align-items: flex-start; background: var(--bg-white);
+      border: 1px solid #e9f0f5; border-radius: var(--radius-lg); padding: var(--space-12) var(--space-16); box-shadow: 0 5px 18px rgba(var(--blue-dark-rgb), .05); text-align: left; }
+    .ms-n { width: 34px; height: 34px; border-radius: var(--radius-circle); background: var(--blue-primary); color: var(--bg-white); font-weight: var(--weight-bold); font-size: var(--font-15);
+      display: flex; align-items: center; justify-content: center; }
+    .ms-step:nth-child(2) .ms-n { background: var(--gradient-green-end); }
+    .ms-step:nth-child(3) .ms-n { background: var(--blue-dark); }
+    .ms-step:nth-child(4) .ms-n { background: linear-gradient(135deg,var(--blue-primary),var(--gradient-green-end)); }
+    .ms-step h4 { font-size: 14.5px; color: var(--blue-dark); margin: var(--space-4) 0 var(--space-4); }
+    .ms-step p { margin: 0; font-size: 12.5px; color: #4a5b68; line-height: var(--leading-normal); text-align: left; }
+    .ms-docs { background: #f7fbfd; border-radius: var(--radius-14); padding: var(--space-18) var(--space-20); text-align: left; }
+    .ms-docs h4 { display: flex; align-items: center; gap: var(--space-8); font-size: var(--font-14); color: var(--blue-dark); margin: 0 0 var(--space-12); }
+    .ms-docs h4 i, .ms-docs h4 svg { width: 17px; height: 17px; color: var(--gradient-green-end); }
+    .ms-docs ul { list-style: none; padding: 0; margin: 0; }
+    .ms-docs li { position: relative; padding-left: var(--space-16); margin-bottom: var(--space-10); font-size: var(--font-13); line-height: var(--leading-normal); color: #3d4d5a; text-align: left; }
+    .ms-docs li::before { content: ''; position: absolute; left: 0; top: var(--space-8); width: 6px; height: 6px; border-radius: var(--radius-circle); background: var(--gradient-green-end); }
+
+    /* Condiciones generales, seccion 5 del pliego. */
+    .cg-accept { max-width: 1200px; margin: var(--space-6) auto 0; display: flex; gap: var(--space-14); align-items: flex-start;
+      background: linear-gradient(90deg, rgba(var(--blue-primary-rgb), .08), rgba(var(--gradient-green-end-rgb), .08)); border-left: 4px solid var(--gradient-green-end);
+      border-radius: 0 var(--radius-lg) var(--radius-lg) 0; padding: var(--space-12) var(--space-18); }
+    .cg-accept i, .cg-accept svg { width: 22px; height: 22px; color: var(--gradient-green-end); flex-shrink: 0; margin-top: 2px; }
+    .cg-accept p { margin: 0; font-size: var(--font-13); color: #3d4d5a; line-height: var(--leading-normal); text-align: left; }
+    .cg-accept strong { color: var(--blue-dark); }
+    .cg-accept em { color: #9aa8b3; font-style: normal; }
+    .cg-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-14); max-width: 1200px; margin: var(--space-14) auto 0; }
+    .cg-card { background: var(--bg-white); border: 1px solid #e9f0f5; border-radius: var(--radius-14); padding: var(--space-14) var(--space-18);
+      box-shadow: 0 5px 18px rgba(var(--blue-dark-rgb), .05); text-align: left; }
+    .cg-head { display: flex; align-items: center; gap: var(--space-10); margin-bottom: 7px; }
+    .cg-head i, .cg-head svg { width: 18px; height: 18px; color: var(--blue-primary); flex-shrink: 0; }
+    .cg-head h4 { font-size: 14.5px; color: var(--blue-dark); margin: 0; }
+    .cg-card p { margin: 0; font-size: 12.5px; color: #4a5b68; line-height: var(--leading-normal); text-align: left; }
+    ul, ol, li { text-align: left; }
+
+    /* Retroplanning : calendrier + responsabilites en une vue globale. Composant
+       propre a la slide calendario, colonne gauche = livrable + acteur, grille de
+       droite = quand (barre de duree par lot). */
+    .rp { max-width: 1200px; margin: var(--space-10) auto 0; }
+    .rp-head, .rp-wp, .rp-trans { display: grid; grid-template-columns: minmax(340px,1.45fr) 2.15fr; align-items: stretch; }
+    .rp-hlabel { font-size: var(--font-11); font-weight: var(--weight-bold); letter-spacing: .1em; text-transform: uppercase;
+      color: #9aa8b3; display: flex; align-items: flex-end; padding: 0 var(--space-14) var(--space-8) 0; }
+    .rp-months { display: grid; grid-template-columns: repeat(4,1fr); align-self: end; }
+    .rp-months span { text-align: center; font-size: 12.5px; font-weight: var(--weight-bold); color: var(--bg-white); padding: var(--space-9) 0; }
+    .rp-months span:nth-child(1) { background: #2f7ec2; border-radius: var(--radius-md) 0 0 0; }
+    .rp-months span:nth-child(2) { background: #1c6aac; }
+    .rp-months span:nth-child(3) { background: #0d5793; }
+    .rp-months span:nth-child(4) { background: var(--blue-dark); border-radius: 0 var(--radius-md) 0 0; }
+    .rp-translbl { font-size: var(--font-11); font-weight: var(--weight-bold); color: #7c8b96; display: flex; align-items: center;
+      gap: 7px; padding: var(--space-8) var(--space-14) var(--space-8) 0; }
+    .rp-translbl i, .rp-translbl svg { width: 14px; height: 14px; color: #7c8b96; }
+    .rp-transbar { position: relative; padding: var(--space-6) 0; }
+    .rp-transbar span { display: flex; align-items: center; height: 22px; padding-left: var(--space-12); border-radius: 6px;
+      background: repeating-linear-gradient(90deg,#eef4f8,#eef4f8 9px,#e2edf4 9px,#e2edf4 18px);
+      font-size: var(--font-10); font-weight: var(--weight-bold); color: #8393a0; letter-spacing: .04em; }
+    .rp-phase { display: flex; align-items: center; gap: 11px; font-size: 12.5px; font-weight: var(--weight-black);
+      letter-spacing: .18em; text-transform: uppercase; padding: var(--space-16) 0 5px; text-align: left; }
+    .rp-phase::before { content: ''; width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+    .rp-phase::after { content: ''; flex: 1 1 auto; height: 2px; border-radius: 2px; }
+    .rp-phase.a { color: var(--blue-primary); }
+    .rp-phase.a::before { background: var(--blue-primary); }
+    .rp-phase.a::after { background: linear-gradient(90deg, rgba(var(--blue-primary-rgb), .5), rgba(var(--blue-primary-rgb), 0)); }
+    .rp-phase.b { color: var(--gradient-green-end); }
+    .rp-phase.b::before { background: var(--gradient-green-end); }
+    .rp-phase.b::after { background: linear-gradient(90deg, rgba(var(--gradient-green-end-rgb), .5), rgba(var(--gradient-green-end-rgb), 0)); }
+    .rp-left { padding: var(--space-9) var(--space-16) 11px 0; border-top: 1px solid #eef3f7; }
+    .rp-wpname { font-size: 13.5px; font-weight: var(--weight-bold); color: var(--blue-dark); margin-bottom: 7px;
+      display: flex; align-items: center; gap: var(--space-9); }
+    .rp-dur { font-size: var(--font-10); font-weight: var(--weight-bold); color: #6b7d8a; background: #f0f5f9;
+      padding: 2px var(--space-9); border-radius: var(--radius-2xl); letter-spacing: .02em; white-space: nowrap; }
+    .rp-del { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 5px; }
+    .rp-del li { display: grid; grid-template-columns: 60px 1fr auto; gap: var(--space-9); align-items: center; text-align: left; }
+    .rp-txt { font-size: 11.5px; color: #4a5b68; line-height: var(--leading-snug); }
+    .rp-chip { font-size: 8px; font-weight: var(--weight-black); letter-spacing: .02em; text-transform: uppercase;
+      color: var(--bg-white); padding: var(--space-4) 0; border-radius: 5px; text-align: center; }
+    .rp-chip.ay { background: var(--gradient-green-end); }
+    .rp-chip.al { background: var(--blue-dark); }
+    .rp-chip.bo { background: #f0921f; }
+    .rp-date { font-size: 10.5px; font-weight: var(--weight-bold); color: #6b7d8a; white-space: nowrap; }
+    .rp-track { position: relative; border-top: 1px solid #eef3f7; }
+    .rp-bar { position: absolute; top: 13px; height: 11px; border-radius: 6px; box-shadow: 0 2px 7px rgba(var(--blue-dark-rgb), .14); }
+    .rp-bar.a, .rp-bar.b { background: #c3ced6; }
+    .rp-bar.wp-encuadre { left: 25%; width: 14%; }
+    .rp-bar.wp-diagnostico { left: 39%; width: 19%; }
+    .rp-bar.wp-validacion { left: 58%; width: 24%; }
+    .rp-bar.wp-cuantificacion { left: 78%; width: 6%; }
+    .rp-bar.wp-regularizacion { left: 84%; width: 6%; }
+    .rp-bar.wp-recuperacion { left: 88%; width: 12%; }
+    .rp-foot { max-width: 1200px; margin: var(--space-12) auto 0; display: flex; gap: var(--space-18); align-items: center;
+      font-size: 10.5px; color: #8393a0; }
+    .rp-foot .rp-key { display: flex; align-items: center; gap: var(--space-6); }
+    .rp-foot .rp-dot { width: 10px; height: 10px; border-radius: 3px; }
+    .rp-foot .rp-dot.ay { background: var(--gradient-green-end); } .rp-foot .rp-dot.al { background: var(--blue-dark); }
+    .rp-foot .rp-dot.bo { background: #f0921f; }
+
+    /* Global y local : 4 colonnes photo, style Feu Vert en marque Ayming. */
+    .gl-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-24); max-width: 1200px; margin: var(--space-20) auto 0; }
+    .gl-col { display: flex; flex-direction: column; text-align: center; }
+    .gl-photo { position: relative; }
+    .gl-img { border-radius: var(--radius-xl); overflow: hidden; aspect-ratio: 4 / 3.1; box-shadow: 0 10px 26px rgba(var(--blue-dark-rgb), .15); }
+    .gl-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .gl-cross { position: absolute; right: var(--space-14); bottom: -16px; width: 36px; height: 36px; border-radius: 10px;
+      background: linear-gradient(135deg,var(--blue-primary),var(--gradient-green-end)); display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 7px 16px rgba(var(--gradient-green-end-rgb), .34); z-index: 2; }
+    .gl-cross::before { content: '+'; color: var(--bg-white); font-weight: var(--weight-black); font-size: 24px; line-height: var(--leading-tight); margin-top: -2px; }
+    .gl-col h4 { font-size: var(--font-16); color: var(--blue-primary); margin: var(--space-26) 0 var(--space-6); text-align: center; }
+    .gl-col p { font-size: 12.5px; color: #4a5b68; line-height: var(--leading-normal); margin: 0; text-align: center; }
+
+    /* Variante value-detail : chaque item devient titre + sous-texte au lieu d'une puce coche. */
+    .value-detail-list.vd-titled li { display: block; margin-bottom: var(--space-20); }
+    .value-detail-list.vd-titled li h4 { font-size: var(--font-18); font-weight: var(--weight-bold); color: var(--blue-dark); margin: 0 0 var(--space-4); line-height: 1.25; }
+    .value-detail-list.vd-titled li p { font-size: var(--font-15); color: #4a5b68; line-height: var(--leading-normal); margin: 0; }
+    /* metodo-1 et metodo-2 sont passees a 5 items chacune : marges et corps de texte
+       resserres, sur ces deux slides seulement, pour rester dans la hauteur disponible. */
+    .slide[data-chapter="metodo-1"] .value-detail-list.vd-titled li,
+    .slide[data-chapter="metodo-2"] .value-detail-list.vd-titled li { margin-bottom: var(--space-12); }
+    .slide[data-chapter="metodo-1"] .value-detail-list.vd-titled li h4,
+    .slide[data-chapter="metodo-2"] .value-detail-list.vd-titled li h4 { margin: 0 0 2px; }
+    .slide[data-chapter="metodo-1"] .value-detail-list.vd-titled li p,
+    .slide[data-chapter="metodo-2"] .value-detail-list.vd-titled li p { font-size: var(--font-14); line-height: 1.45; }
+    /* Le moteur ne cale l'entree animee que des items 1 a 4 (pas de regle nth-child(5)
+       dans slides.css), donc un 5e item herite du delai par defaut (0s) et apparait
+       en meme temps que les autres au lieu de suivre le rythme. Correctif local :
+       on prolonge la meme cadence de .10s pour ces deux diapositives seulement. */
+    .slide[data-chapter="metodo-1"] .value-detail-list li:nth-child(5),
+    .slide[data-chapter="metodo-2"] .value-detail-list li:nth-child(5) { animation-delay: .55s; }
+
+    /* Metodologia : timeline verticale, titre a gauche, etapes a droite (style Acciline). */
+    .mt-layout { display: grid; grid-template-columns: .82fr 1.55fr; gap: 54px; max-width: 1200px; margin: var(--space-6) auto 0; align-items: center; }
+    .mt-title { font-size: 34px; font-weight: var(--weight-bold); line-height: 1.2; text-align: left;
+      background: linear-gradient(90deg,var(--blue-primary),var(--gradient-green-end)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+    /* Arc en fond, grand demi-cercle dont le titre occupe le creux. Espacement des
+       lignes agrandi (gap 24->32px, plus 14px de marge additionnelle avant la ligne 3
+       pour que la paire 2-3 respire plus que la paire 1-2 : 32 vs 46 entre les paires).
+       NOTE DE VERIFICATION (Playwright, mesures repetees) : a 1280x720 fitSlide calcule
+       systematiquement scale(1.07857) sur cette diapositive et .slide affiche 45px de
+       debordement (scrollHeight 765 vs clientHeight 720), IDENTIQUE que la hauteur
+       brute ajoutee soit +14px ou +30px. Le chiffre ne bouge pas avec l'espacement
+       vertical, donc la contrainte qui fixe ce scale est ailleurs (vraisemblablement
+       horizontale, cf. fitSlide dans slides.js qui agrandit jusqu'a designScale=1.2 des
+       qu'il reste de la marge sur un axe) : ce debordement preexiste a ce changement de
+       gap et n'est pas cause par lui. Correctif hors perimetre (moteur partage,
+       verification multi-decks requise), signale au porteur plutot que corrige ici.
+       Centres reels mesures a l'echelle 1 (transform gele, Playwright) : y=26 / 214.81
+       / 372.5 relatif au haut de .mt-rows. Rayon 420 et centre x=-340 inchanges
+       (l'ecart vertical reste largement sous le rayon) ; cy bouge avec les lignes 1 et
+       3 : cy=199.25 (leur mi-chemin), rayon 420, centre (-340,199.25). Verifie au bord
+       droit de la colonne titre (x local -54, a 54px de gauche de .mt-rows) que le
+       trait reste hors zone visible : offset vertical au cercle la-bas =
+       racine(420^2-286^2) = 307.6px, soit y = 199.25 +/- 307.6 = -108.35 ou 506.85,
+       tous deux hors de la hauteur reelle du contenu (0 a 458.19px mesures). Decalage
+       de chaque ligne recalcule depuis l'equation du cercle x = cx + racine(r^2-(y-cy)^2). */
+    .mt-rows { position: relative; display: flex; flex-direction: column; gap: var(--space-32); }
+    .mt-rows::before {
+      content: ''; position: absolute; z-index: 0; pointer-events: none; opacity: 0;
+      left: -760px; top: -220.75px; width: 840px; height: 840px; border-radius: var(--radius-circle);
+      border: 2px solid rgba(var(--blue-primary-rgb), .18);
+    }
+    .slide[data-chapter="gobernanza"].active .mt-rows::before { animation: mtArcFadeIn .4s ease forwards; }
+    @keyframes mtArcFadeIn { from { opacity: 0; } to { opacity: 1; } }
+    /* L'arc (centre -340, 199.25, rayon 420) passe par le CENTRE de chaque icone :
+       cy a mi-chemin des lignes 1 et 3, donc lignes 1 et 3 alignees (marge 42.60px)
+       et ligne 2 a l'apex (marge 79.71px). Les lignes restent droites, la rotation
+       n'existe que pendant l'entree et retombe a 0, et les trois entrent depuis le
+       haut (rotate(-7deg) -> 0, y compris la ligne 3, corrigee du +7deg precedent qui
+       la faisait entrer par le bas). */
+    @keyframes mtRowSwingIn { from { opacity: 0; transform: rotate(-7deg); } to { opacity: 1; transform: rotate(0deg); } }
+    @keyframes mtRowSwingIn1 { from { opacity: 0; transform: rotate(-7deg); } to { opacity: 1; transform: rotate(0deg); } }
+    @keyframes mtRowSwingIn3 { from { opacity: 0; transform: rotate(-7deg); } to { opacity: 1; transform: rotate(0deg); } }
+    .mt-row { position: relative; z-index: 1; display: grid; grid-template-columns: 52px 1fr; gap: var(--space-20); align-items: start; opacity: 0; }
+    .mt-row:nth-child(1) { margin-left: 42.60px; width: calc(100% - 42.60px); transform-origin: -382.60px 199.25px; }
+    .mt-row:nth-child(2) { margin-left: 79.71px; width: calc(100% - 79.71px); transform-origin: -419.71px 10.44px; }
+    .mt-row:nth-child(3) { margin-left: 42.60px; width: calc(100% - 42.60px); margin-top: var(--space-14); transform-origin: -382.60px -147.25px; }
+    .slide[data-chapter="gobernanza"].active .mt-row { animation: mtRowSwingIn .6s cubic-bezier(.22,1,.36,1) forwards; }
+    .slide[data-chapter="gobernanza"].active .mt-row:nth-child(1) { animation-name: mtRowSwingIn1; animation-delay: .1s; }
+    .slide[data-chapter="gobernanza"].active .mt-row:nth-child(2) { animation-delay: .28s; }
+    .slide[data-chapter="gobernanza"].active .mt-row:nth-child(3) { animation-name: mtRowSwingIn3; animation-delay: .46s; }
+    .mt-ic { width: 52px; height: 52px; border-radius: var(--radius-14); flex-shrink: 0; display: flex; align-items: center; justify-content: center;
+      background: linear-gradient(135deg,#3cbdf0,var(--blue-primary)); box-shadow: 0 6px 16px rgba(var(--blue-primary-rgb), .30); }
+    .mt-ic svg { width: 26px; height: 26px; color: var(--bg-white); }
+    .mt-body h4 { font-size: var(--font-18); color: var(--blue-primary); margin: 5px 0 var(--space-8); text-align: left; }
+    .mt-body ul { list-style: none; margin: 0; padding: 0; }
+    .mt-body li { position: relative; padding-left: 17px; margin-bottom: var(--space-6); font-size: 13.5px; color: #4a5b68; line-height: 1.45; text-align: left; }
+    .mt-body li::before { content: ''; position: absolute; left: 0; top: var(--space-8); width: 6px; height: 6px; border-radius: var(--radius-circle); background: var(--blue-primary); }
+
+    /* Continuite : l'en-tete metodo reprend l'en-tete icone de la slide Dos areas. */
+    .value-detail-content .area-head { display: flex; align-items: center; gap: 15px; margin-bottom: var(--space-26); padding-bottom: 0; border-bottom: none; }
+    .value-detail-content .area-ic { width: 54px; height: 54px; border-radius: var(--radius-14); }
+    .value-detail-content .area-ic svg { width: 28px; height: 28px; }
+    .slide[data-chapter="metodo-1"] .value-detail-content .area-ic { background: #e9f5fc; }
+    .slide[data-chapter="metodo-1"] .value-detail-content .area-ic svg { color: var(--blue-primary); }
+    .slide[data-chapter="metodo-2"] .value-detail-content .area-ic { background: #e4f6ef; }
+    .slide[data-chapter="metodo-2"] .value-detail-content .area-ic svg { color: var(--gradient-green-end); }
+    .value-detail-content .area-num { font-size: var(--font-12); }
+    .value-detail-content .area-title { font-size: 27px; line-height: 1.15; }
+
+    /* Slide Documentos necesarios : deux colonnes, une par aire. */
+    /* Panneau clair, trois colonnes separees par des filets fins : composition
+       plus aerienne que les anciennes cartes a bordures et ombres marquees.
+       "En general" (7 items) recoit une colonne plus large que les deux autres. */
+    .docs3 { display: grid; grid-template-columns: 1.3fr 1fr 1fr; max-width: 1180px; margin: var(--space-20) auto 0;
+      background: #fbfdfe; border-radius: var(--radius-14); }
+    .docs3-col { padding: var(--space-18) var(--space-26); border-left: 1px solid #e6eef4; text-align: left; }
+    .docs3-col:first-child { border-left: none; }
+    .docs3-head { display: flex; align-items: center; gap: var(--space-9); margin-bottom: 11px; }
+    .docs3-ic { width: 26px; height: 26px; border-radius: 7px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
+    .docs3-ic svg { width: 14px; height: 14px; }
+    .docs3-col.a .docs3-ic { background: #e9f5fc; } .docs3-col.a .docs3-ic svg { color: var(--blue-primary); }
+    .docs3-col.b .docs3-ic { background: #e4f6ef; } .docs3-col.b .docs3-ic svg { color: var(--gradient-green-end); }
+    .docs3-col.c .docs3-ic { background: #eef3f7; } .docs3-col.c .docs3-ic svg { color: var(--blue-dark); }
+    .docs3-head h4 { font-size: 12.5px; font-weight: var(--weight-bold); color: var(--blue-dark); margin: 0; text-transform: uppercase; letter-spacing: .04em; }
+    .docs3-list { list-style: none; margin: 0; padding: 0; }
+    .docs3-list li { position: relative; padding-left: 13px; margin-bottom: var(--space-6); font-size: var(--font-13); color: #3d4d5a; line-height: 1.35; }
+    .docs3-list li::before { content: ''; position: absolute; left: 0; top: var(--space-6); width: 5px; height: 5px; border-radius: var(--radius-circle); }
+    .docs3-col.a .docs3-list li::before { background: var(--blue-primary); }
+    .docs3-col.b .docs3-list li::before { background: var(--gradient-green-end); }
+    .docs3-col.c .docs3-list li::before { background: var(--blue-dark); }
+    .docs3-list li:last-child { margin-bottom: 0; }
+    .docs-coverage { max-width: 1180px; margin: var(--space-18) auto 0; display: flex; gap: var(--space-14); align-items: flex-start;
+      background: linear-gradient(90deg, rgba(var(--blue-primary-rgb), .08), rgba(var(--gradient-green-end-rgb), .08)); border-left: 4px solid var(--gradient-green-end);
+      border-radius: 0 var(--radius-lg) var(--radius-lg) 0; padding: var(--space-12) var(--space-18); }
+    .docs-coverage i, .docs-coverage svg { width: 22px; height: 22px; color: var(--gradient-green-end); flex-shrink: 0; margin-top: 2px; }
+    .docs-coverage p { margin: 0; font-size: var(--font-13); color: #3d4d5a; line-height: var(--leading-normal); text-align: left; }
+    .docs-coverage strong { color: var(--blue-dark); }
+
+    /* Animation d'entree du retroplanning (slide calendario). */
+    @keyframes rpIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    @keyframes rpBarGrow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    .slide[data-chapter="calendario"] .rp-trans,
+    .slide[data-chapter="calendario"] .rp-phase,
+    .slide[data-chapter="calendario"] .rp-wp { opacity: 0; }
+    .slide[data-chapter="calendario"] .rp-bar { transform: scaleX(0); transform-origin: left center; }
+    .slide[data-chapter="calendario"].active .rp > :nth-child(2) { animation: rpIn .5s cubic-bezier(.22,1,.36,1) .05s forwards; }
+    .slide[data-chapter="calendario"].active .rp > :nth-child(3) { animation: rpIn .5s cubic-bezier(.22,1,.36,1) .16s forwards; }
+    .slide[data-chapter="calendario"].active .rp > :nth-child(4) { animation: rpIn .5s cubic-bezier(.22,1,.36,1) .26s forwards; }
+    .slide[data-chapter="calendario"].active .rp > :nth-child(5) { animation: rpIn .5s cubic-bezier(.22,1,.36,1) .36s forwards; }
+    .slide[data-chapter="calendario"].active .rp > :nth-child(6) { animation: rpIn .5s cubic-bezier(.22,1,.36,1) .46s forwards; }
+    .slide[data-chapter="calendario"].active .rp > :nth-child(7) { animation: rpIn .5s cubic-bezier(.22,1,.36,1) .58s forwards; }
+    .slide[data-chapter="calendario"].active .rp > :nth-child(8) { animation: rpIn .5s cubic-bezier(.22,1,.36,1) .68s forwards; }
+    .slide[data-chapter="calendario"].active .rp > :nth-child(9) { animation: rpIn .5s cubic-bezier(.22,1,.36,1) .78s forwards; }
+    .slide[data-chapter="calendario"].active .rp > :nth-child(10) { animation: rpIn .5s cubic-bezier(.22,1,.36,1) .88s forwards; }
+    .slide[data-chapter="calendario"].active .rp > :nth-child(4) .rp-bar { animation: rpBarGrow .55s cubic-bezier(.22,1,.36,1) .40s forwards; }
+    .slide[data-chapter="calendario"].active .rp > :nth-child(5) .rp-bar { animation: rpBarGrow .55s cubic-bezier(.22,1,.36,1) .50s forwards; }
+    .slide[data-chapter="calendario"].active .rp > :nth-child(6) .rp-bar { animation: rpBarGrow .55s cubic-bezier(.22,1,.36,1) .60s forwards; }
+    .slide[data-chapter="calendario"].active .rp > :nth-child(7) .rp-bar { animation: rpBarGrow .55s cubic-bezier(.22,1,.36,1) .70s forwards; }
+    .slide[data-chapter="calendario"].active .rp > :nth-child(9) .rp-bar { animation: rpBarGrow .55s cubic-bezier(.22,1,.36,1) .90s forwards; }
+    .slide[data-chapter="calendario"].active .rp > :nth-child(10) .rp-bar { animation: rpBarGrow .55s cubic-bezier(.22,1,.36,1) 1.0s forwards; }
+      /* Bandeau de certifications de la couverture : fond blanc volontaire, les PNG
+       ont des fonds blancs opaques et le patchwork se voyait dans l'export PPTX. */
+    .slide.cover .cover-right .cert-strip { background: var(--bg-white); border-radius: var(--radius-14);
+      padding: var(--space-12) var(--space-18); left: auto; right: var(--space-24); box-shadow: 0 4px 14px rgba(var(--blue-dark-rgb), .10); }
+</style>
+</head>
+<body data-audience="client" data-no-partners>
+
+  <nav class="chapter-nav">
+    <div class="nav-toggle"><span></span><span></span><span></span></div>
+    <div class="nav-header">
+      <div class="nav-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
+      <span class="nav-subtitle">Magic Hotel Group, revisión de las cotizaciones</span>
+    </div>
+    <div class="nav-section">
+      <div class="nav-section-title">El contexto</div>
+      <div class="nav-item active" data-slide="0"><span class="nav-item-number">01</span>Portada</div>
+      <div class="nav-item" data-slide="1"><span class="nav-item-number">02</span>Índice</div>
+      <div class="nav-item" data-slide="3"><span class="nav-item-number">03</span>Cuatro áreas de estudio</div>
+      <div class="nav-item" data-slide="4"><span class="nav-item-number">04</span>Una solución ideal</div>
+    </div>
+    <div class="nav-section">
+      <div class="nav-section-title">Nuestra propuesta</div>
+      <div class="nav-item" data-slide="6"><span class="nav-item-number">05</span>Metodología</div>
+      <div class="nav-item" data-slide="7"><span class="nav-item-number">06</span>Calendario</div>
+      <div class="nav-item" data-slide="8"><span class="nav-item-number">07</span>Informe de evaluación</div>
+      <div class="nav-item" data-slide="10"><span class="nav-item-number">08</span>Tratamiento de datos</div>
+      <div class="nav-item" data-slide="15"><span class="nav-item-number">09</span>Ayming International HR</div>
+      <div class="nav-item" data-slide="19"><span class="nav-item-number">10</span>Referencias</div>
+      <div class="nav-item" data-slide="20"><span class="nav-item-number">11</span>Equipo</div>
+      <div class="nav-item" data-slide="22"><span class="nav-item-number">12</span>Oferta económica</div>
+      <div class="nav-item" data-slide="23"><span class="nav-item-number">13</span>Una visión a futuro</div>
+    </div>
+  </nav>
+
+  <div class="slide-counter"></div>
+
+  <main class="presentation">
+
+<!-- SLIDES GO HERE -->
+<section class="slide cover active" data-chapter="cover">
+    <style>
+      /* Logo du client accole au logo Ayming, uniquement sur cette couverture (pas les
+         dividers, qui partagent .cover-logo). Meme filtre blanc que le moteur applique
+         deja a .cover-logo img, meme hauteur (100% de la rangee 55px), separateur fin. */
+      .slide[data-chapter="cover"] .cover-logo-sep { width: 1px; height: 32px; background: rgba(255,255,255,.4); }
+    </style>
+    <div class="cover-layout">
+      <div class="cover-left">
+        <div class="cover-logo">
+          <img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming">
+          <span class="cover-logo-sep"></span>
+          <img src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/magic-logo-blanco.png" alt="Magic Hotel Group">
+        </div>
+        <h1 class="cover-title">Revisi&oacute;n de las<br>cotizaciones</h1>
+        <p class="cover-subtitle">Propuesta de servicios de consultoría para Magic Hotel Group. Revisión, recuperación y defensa ante la Tesorería General de la Seguridad Social.</p>
+      </div>
+      <div class="cover-right">
+        <img class="cover-image" src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/magic-cover.jpg" alt="Magic Hotel Group">
+      </div>
+    </div>
+  </section>
+
+<section class="slide" data-chapter="indice">
+    <div class="slide-inner">
+      <h1 class="slide-title">Índice</h1>
+      <div class="toc">
+        <div class="toc-row"><span class="toc-num">01</span><div class="toc-body"><h4>Contexto</h4><p>La situaci&oacute;n de las empresas en Espa&ntilde;a</p></div></div>
+        <div class="toc-row"><span class="toc-num">02</span><div class="toc-body"><h4>Metodolog&iacute;a de intervenci&oacute;n</h4><p>Nuestro enfoque y sus beneficios</p></div></div>
+        <div class="toc-row"><span class="toc-num">03</span><div class="toc-body"><h4>Herramientas y Tratamiento de Datos</h4><p>Gesti&oacute;n y protecci&oacute;n de grandes vol&uacute;menes de datos confidenciales</p></div></div>
+        <div class="toc-row"><span class="toc-num">04</span><div class="toc-body"><h4>Presentaci&oacute;n de Ayming</h4><p>Nuestras referencias y presencia internacional</p></div></div>
+        <div class="toc-row"><span class="toc-num">05</span><div class="toc-body"><h4>Oferta econ&oacute;mica</h4><p>Honorarios exclusivamente a &eacute;xito</p></div></div>
+      </div>
+    </div>
+    <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
+  </section>
+
+<section class="slide cover" data-chapter="divider">
+    <div class="cover-layout">
+      <div class="cover-left">
+        <div class="cover-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
+        <p class="divider-eyebrow">01</p>
+        <h1 class="cover-title">Contexto</h1>
+        <p class="cover-subtitle">La situaci&oacute;n de las empresas en Espa&ntilde;a</p>
+      </div>
+      <div class="cover-right"><img class="cover-image" src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/magic-div-contexto.jpg" alt="Magic Hotel Group"></div>
+    </div>
+  </section>
+
+<section class="slide" data-chapter="areas">
+  <style>
+    /* Regles reprises du head de spain/charges-sociales-spain/slides, portees sur cette slide. */
+    .slide[data-chapter="areas"] .slide-inner > .slide-title + .content-paragraph {margin-top: -34px; margin-bottom: 36px; }
+    .slide[data-chapter="areas"] .lead-compact {font-size: var(--font-14); }
+    .slide[data-chapter="areas"].active .gantt-bar {animation: ganttBarGrow .5s cubic-bezier(.22,1,.36,1) forwards; }
+    .slide[data-chapter="areas"].active .gantt-bar.bar-1 {animation-delay: .30s; }
+    .slide[data-chapter="areas"].active .gantt-label.lbl-1 {animation: ganttBarGrow .4s ease .40s forwards; }
+    .slide[data-chapter="areas"].active .gantt-bar.bar-2 {animation-delay: .50s; }
+    .slide[data-chapter="areas"].active .gantt-label.lbl-2 {animation: ganttBarGrow .4s ease .60s forwards; }
+    .slide[data-chapter="areas"].active .gantt-bar.bar-3 {animation-delay: .70s; }
+    .slide[data-chapter="areas"].active .gantt-label.lbl-3 {animation: ganttBarGrow .4s ease .80s forwards; }
+    .slide[data-chapter="areas"].active .gantt-bar.bar-4 {animation-delay: .90s; }
+    .slide[data-chapter="areas"].active .gantt-label.lbl-4 {animation: ganttBarGrow .4s ease 1.0s forwards; }
+    .slide[data-chapter="areas"].active .gantt-bar.bar-5 {animation-delay: 1.1s; }
+    .slide[data-chapter="areas"].active .gantt-label.lbl-5 {animation: ganttBarGrow .4s ease 1.2s forwards; }
+    .slide[data-chapter="areas"] .area-grid {display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-22); align-items: stretch;
+      max-width: 1180px; margin: var(--space-14) auto 0; }
+    .slide[data-chapter="areas"] .area-card {background: var(--bg-white); border: 1px solid #e9f0f5; border-radius: 18px; padding: var(--space-22) var(--space-24) var(--space-20);
+      box-shadow: 0 8px 28px rgba(var(--blue-dark-rgb), .07); display: flex; flex-direction: column; text-align: left; }
+    .slide[data-chapter="areas"] .area-head {display: flex; align-items: center; gap: var(--space-12); margin-bottom: var(--space-12); }
+    .slide[data-chapter="areas"] .area-num {font-size: var(--font-11); font-weight: var(--weight-bold); letter-spacing: .16em; text-transform: uppercase; color: #9aa8b3; }
+    .slide[data-chapter="areas"] .area-title {font-size: 19px; font-weight: var(--weight-bold); color: var(--blue-dark); line-height: 1.2; }
+    .slide[data-chapter="areas"] .area-lead {font-size: 13.5px; color: #4a5b68; line-height: 1.55; margin: 0 0 var(--space-14); text-align: left; }
+    .slide[data-chapter="areas"] .area-lead.area-lead-emphasis {font-size: 14.5px; }
+    .slide[data-chapter="areas"] .area-lead strong {color: var(--blue-dark); }
+    .slide[data-chapter="areas"] .area-card {border-top: 3px solid var(--blue-primary); }
+    .slide[data-chapter="areas"] .area-card.green {border-top-color: var(--gradient-green-end); }
+    .slide[data-chapter="areas"] .area-card.green .area-chip svg {color: var(--gradient-green-end); }
+    .slide[data-chapter="areas"] .area-head {padding-bottom: var(--space-14); border-bottom: 1px solid #eef3f7; }
+    .slide[data-chapter="areas"] .area-htext {flex: 1; min-width: 0; }
+    .slide[data-chapter="areas"] .area-ic {width: 40px; height: 40px; border-radius: 11px; flex-shrink: 0;
+      display: flex; align-items: center; justify-content: center; }
+    .slide[data-chapter="areas"] .area-ic svg {width: 22px; height: 22px; }
+    .slide[data-chapter="areas"] .area-card .area-ic {background: #e9f5fc; }
+    .slide[data-chapter="areas"] .area-card .area-ic svg {color: var(--blue-primary); }
+    .slide[data-chapter="areas"] .area-card.green .area-ic {background: #e4f6ef; }
+    .slide[data-chapter="areas"] .area-card.green .area-ic svg {color: var(--gradient-green-end); }
+    .slide[data-chapter="areas"] .area-card.green .area-num {color: #6aa08f; }
+    .slide[data-chapter="areas"] .dl {margin-top: 2px; }
+    .slide[data-chapter="areas"] .dl-lab {display: flex; align-items: center; gap: var(--space-6); font-size: 10.5px; font-weight: var(--weight-bold);
+      letter-spacing: .06em; text-transform: uppercase; color: #9aa8b3; margin: 0 0 var(--space-6); }
+    .slide[data-chapter="areas"] .dl-lab.sep {margin-top: var(--space-12); }
+    .slide[data-chapter="areas"] .dl-lab i, .slide[data-chapter="areas"] .dl-lab svg {width: 13px; height: 13px; }
+    .slide[data-chapter="areas"] .dl-row {display: grid; grid-template-columns: auto 1fr; gap: var(--space-8); align-items: baseline;
+      padding: var(--space-6) var(--space-8); border-radius: 6px; background: #f4f8fb; margin-bottom: 5px; }
+    .slide[data-chapter="areas"] .dl-row.on {background: linear-gradient(90deg,#e6f4fb,#e4f6ef); }
+    .slide[data-chapter="areas"] .dl-d {font-size: var(--font-11); font-weight: var(--weight-bold); color: var(--blue-dark); }
+    .slide[data-chapter="areas"] .dl-w {font-size: var(--font-11); color: #4a5b68; line-height: 1.35; text-align: left; }
+    .slide[data-chapter="areas"] .area-foot {margin-top: var(--space-20); padding-top: 0; }
+    .slide[data-chapter="areas"] .ds-foot {font-size: 10.5px; color: #9aa8b3; margin-top: var(--space-8); text-align: left; }
+    .slide[data-chapter="areas"] .imp2 {display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-10); }
+    .slide[data-chapter="areas"] .imp2-card {background: #f7fbfd; border-radius: 10px; padding: 11px 13px; text-align: left; }
+    .slide[data-chapter="areas"] .imp2-rates {display: flex; align-items: baseline; gap: var(--space-8); }
+    .slide[data-chapter="areas"] .imp2-rates b {font-size: 22px; font-weight: var(--weight-bold); color: var(--blue-dark); line-height: var(--leading-tight); }
+    .slide[data-chapter="areas"] .imp2-rates .to {color: var(--blue-primary); font-weight: var(--weight-bold); font-size: var(--font-14); }
+    .slide[data-chapter="areas"] .imp2-sub {font-size: 10.5px; color: #6b7d8a; margin-top: var(--space-6); line-height: 1.35; }
+    .slide[data-chapter="areas"] .imp2.rate-single {grid-template-columns: 1fr; }
+    .slide[data-chapter="areas"] .imp2.rate-single .imp2-card {padding: 9px 12px; }
+    .slide[data-chapter="areas"] .imp2.rate-single .rate-row {display: flex; align-items: flex-start; justify-content: center; gap: 18px; text-align: center; }
+    .slide[data-chapter="areas"] .imp2.rate-single .imp2-rates {justify-content: center; }
+    .slide[data-chapter="areas"] .imp2.rate-single .to {font-size: 22px; margin-top: 2px; }
+    .slide[data-chapter="areas"] .imp2.rate-single .rate-mid {font-size: 24px; }
+    .slide[data-chapter="areas"] .imp2.rate-single .imp2-note {text-align: center; margin-top: 10px; }
+    .slide[data-chapter="areas"] .g3-key .sw.on {background: #e3f5ec; border-color: #bfe6d4; }
+    .slide[data-chapter="areas"].slide-introduction {padding: 0; }
+    .slide[data-chapter="areas"] .slide-introduction .slide-inner {padding-left: 0; padding-right: 0; max-width: none; }
+    .slide[data-chapter="areas"] .chev-row.green .chev {background: var(--gradient-green-end); }
+    .slide[data-chapter="areas"] .chev-cols.green .chev-col li::before {background: var(--blue-primary); }
+    .slide[data-chapter="areas"] .doc-band.green h4 {color: var(--gradient-green-end); }
+    .slide[data-chapter="areas"] .doc-band.green h4 i, .slide[data-chapter="areas"] .doc-band.green h4 svg {color: var(--gradient-green-end); }
+    .slide[data-chapter="areas"] .value-detail-content .area-head {display: flex; align-items: center; gap: 15px; margin-bottom: var(--space-26); padding-bottom: 0; border-bottom: none; }
+    .slide[data-chapter="areas"] .value-detail-content .area-ic {width: 54px; height: 54px; border-radius: var(--radius-14); }
+    .slide[data-chapter="areas"] .value-detail-content .area-ic svg {width: 28px; height: 28px; }
+    .slide[data-chapter="areas"] .value-detail-content .area-num {font-size: var(--font-12); }
+    .slide[data-chapter="areas"] .area-grid.three {grid-template-columns: repeat(3, 1fr); max-width: 1480px; gap: var(--space-20); }
+    .slide[data-chapter="areas"] .area-grid.three .area-card {padding: var(--space-20) var(--space-20) var(--space-18); }
+    .slide[data-chapter="areas"] .area-grid.three .area-title {font-size: 17px; }
+    .slide[data-chapter="areas"] .area-grid.three .area-lead {font-size: 13px; margin-bottom: var(--space-12); }
+    .slide[data-chapter="areas"] .area-grid.three .area-lead.area-lead-emphasis {font-size: 13.5px; }
+    .slide[data-chapter="areas"] .area-grid.three .area-foot {margin-top: auto; }
+    .slide[data-chapter="areas"] .area-grid.three .imp2.rate-single .rate-row {gap: 10px; }
+    .slide[data-chapter="areas"] .area-grid.three .imp2-rates b {font-size: 19px; }
+    .slide[data-chapter="areas"] .area-grid.three .imp2.rate-single .rate-mid {font-size: 20px; }
+    .slide[data-chapter="areas"] .area-grid.three .imp2.rate-single .to {font-size: 18px; }
+    .slide[data-chapter="areas"] .area-grid.three .rate-row > div {flex: 1 1 0; }
+    .slide[data-chapter="areas"] .area-card.mid {border-top-color: var(--blue-mid); }
+    .slide[data-chapter="areas"] .area-card.mid .area-ic {background: #e6eff7; }
+    .slide[data-chapter="areas"] .area-card.mid .area-ic svg {color: var(--blue-mid); }
+    .slide[data-chapter="areas"] .area-card.mid .area-num {color: #7d99b3; }
+    .slide[data-chapter="areas"] .area-grid.four {grid-template-columns: repeat(4, 1fr); max-width: 1520px; gap: var(--space-14); margin-top: 0; }
+    .slide[data-chapter="areas"] .area-grid.four .area-card {padding: var(--space-16) var(--space-14) var(--space-14); }
+    .slide[data-chapter="areas"] .area-grid.four .area-head {gap: var(--space-10); padding-bottom: var(--space-10); }
+    .slide[data-chapter="areas"] .area-grid.four .area-ic {width: 34px; height: 34px; border-radius: 9px; }
+    .slide[data-chapter="areas"] .area-grid.four .area-ic svg {width: 19px; height: 19px; }
+    .slide[data-chapter="areas"] .area-grid.four .area-title {font-size: 15px; }
+    .slide[data-chapter="areas"] .area-grid.four .area-lead {font-size: 12px; line-height: 1.5; margin-bottom: var(--space-10); }
+    .slide[data-chapter="areas"] .area-grid.four .area-lead.area-lead-emphasis {font-size: 12.5px; }
+    .slide[data-chapter="areas"] .area-grid.four .dl-row {padding: 4px var(--space-8); margin-bottom: 4px; }
+    .slide[data-chapter="areas"] .area-grid.four .dl-lab.sep {margin-top: var(--space-8); }
+    .slide[data-chapter="areas"] .area-grid.four .ds-foot, .slide[data-chapter="areas"] .area-grid.four .imp2-sub {font-size: 10px; }
+    .slide[data-chapter="areas"] .area-grid.four .imp2.rate-single .rate-row {gap: 6px; }
+    .slide[data-chapter="areas"] .area-grid.four .imp2-rates b {font-size: 16px; }
+    .slide[data-chapter="areas"] .area-grid.four .imp2.rate-single .rate-mid {font-size: 16px; }
+    .slide[data-chapter="areas"] .area-grid.four .imp2.rate-single .to {font-size: 15px; }
+    .slide[data-chapter="areas"] .area-grid.four .imp2-card {padding: 9px 8px; }
+    .slide[data-chapter="areas"] .area-grid.four .rate-row > div {text-align: center; }
+    .slide[data-chapter="areas"] .area-grid.four .imp2-sub .cnae {display: block; font-weight: var(--weight-bold); color: var(--blue-dark); }
+    .slide[data-chapter="areas"] .area-grid.four .imp2-rates.lab b {font-size: 13px; color: var(--blue-primary); }
+    .slide[data-chapter="areas"] .area-card.dark {border-top-color: var(--blue-dark); }
+    .slide[data-chapter="areas"] .area-card.dark .area-ic {background: #e3ebf1; }
+    .slide[data-chapter="areas"] .area-card.dark .area-ic svg {color: var(--blue-dark); }
+    .slide[data-chapter="areas"] .area-card.dark .area-num {color: #6f8aa0; }
+    .slide[data-chapter="areas"] .value-detail-content .area-title {font-size: 27px; line-height: 1.15; }
+    .slide[data-chapter="areas"].cover .cover-right .cert-strip {background: var(--bg-white); border-radius: var(--radius-14);
+      padding: var(--space-12) var(--space-18); left: auto; right: var(--space-24); box-shadow: 0 4px 14px rgba(var(--blue-dark-rgb), .10); }
+  </style>
+    <div class="slide-inner">
+      <h1 class="slide-title">Cuatro &aacute;reas de estudio</h1>
+      <p class="content-paragraph lead-compact">Cuatro mec&aacute;nicas distintas, un mismo conjunto de datos.</p>
+      <div class="area-grid three four">
+
+        <div class="area-card">
+          <div class="area-head">
+            <div class="area-ic"><i data-lucide="percent"></i></div>
+            <div class="area-htext"><div class="area-num">&Aacute;rea 1</div><div class="area-title">Tipos de cotizaci&oacute;n AT/EP</div></div>
+          </div>
+          <p class="area-lead area-lead-emphasis"><strong>El objetivo: declarar la clasificaci&oacute;n correcta y cotizar lo justo,</strong> corrigiendo las desviaciones tanto al alza como a la baja.</p>
+          <p class="area-lead"><strong>Conformidad.</strong> El tipo depende de la actividad de la empresa (CNAE) y de la ocupaci&oacute;n real de cada empleado, y la ocupaci&oacute;n real prevalece.</p>
+          <p class="area-lead"><strong>Ahorro.</strong> Una ocupaci&oacute;n clasificada por encima de su riesgo real cotiza de m&aacute;s; corregirla baja el tipo y permite recuperar lo pagado.</p>
+          <div class="area-foot">
+            <div class="imp2 rate-single">
+              <div class="imp2-card">
+                <div class="rate-row">
+                  <div><div class="imp2-rates"><b>1,50 %</b></div><div class="imp2-sub"><span class="cnae">CNAE 55.1</span>(Hoteles y alojamientos similares)</div></div>
+                  <span class="to">&larr;</span>
+                  <div><div class="imp2-rates"><b class="rate-mid">2,60 %</b></div><div class="imp2-sub"><span class="cnae">CNAE 95.22</span>(Reparaci&oacute;n y mantenimiento)</div></div>
+                  <span class="to">&rarr;</span>
+                  <div><div class="imp2-rates"><b>3,60 %</b></div><div class="imp2-sub"><span class="cnae">CNAE 81.21</span>(Limpieza general de edificios)</div></div>
+                </div>
+                <div class="imp2-sub imp2-note">La ocupaci&oacute;n real de cada empleado corrige el tipo en ambos sentidos.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="area-card green">
+          <div class="area-head">
+            <div class="area-ic"><i data-lucide="calendar-days"></i></div>
+            <div class="area-htext"><div class="area-num">&Aacute;rea 2</div><div class="area-title">Pagos delegados de incapacidad temporal</div></div>
+          </div>
+          <p class="area-lead">La empresa <strong>adelanta la prestaci&oacute;n</strong> y la deduce de su liquidaci&oacute;n hasta el reintegro efectivo. La lista muestra, por d&iacute;as de baja, qu&eacute; recupera y qu&eacute; soporta.</p>
+          <div class="dl">
+            <div class="dl-lab"><i data-lucide="thermometer"></i>Enfermedad com&uacute;n &middot; d&iacute;as de baja</div>
+            <div class="dl-row"><span class="dl-d">1 a 3</span><span class="dl-w">Sin prestaci&oacute;n</span></div>
+            <div class="dl-row"><span class="dl-d">4 a 15</span><span class="dl-w">60 %, coste empresa</span></div>
+            <div class="dl-row on"><span class="dl-d">16 a 20</span><span class="dl-w">60 %, coste INSS/Mutua</span></div>
+            <div class="dl-row on"><span class="dl-d">Desde el 21</span><span class="dl-w">75 %, coste INSS/Mutua</span></div>
+            <div class="dl-lab sep"><i data-lucide="alert-triangle"></i>Accidente y EP &middot; d&iacute;as de baja</div>
+            <div class="dl-row"><span class="dl-d">D&iacute;a 1</span><span class="dl-w">Salario &iacute;ntegro</span></div>
+            <div class="dl-row on"><span class="dl-d">Desde el d&iacute;a 2</span><span class="dl-w">75 %, coste INSS/Mutua, sin carencia</span></div>
+          </div>
+          <div class="ds-foot">El porcentaje es la prestaci&oacute;n de IT sobre la base reguladora. El coste INSS/Mutua se adelanta en pago delegado y se recupera de la liquidaci&oacute;n.</div>
+        </div>
+
+        <div class="area-card mid">
+          <div class="area-head">
+            <div class="area-ic"><i data-lucide="badge-percent"></i></div>
+            <div class="area-htext"><div class="area-num">&Aacute;rea 3</div><div class="area-title">Bonificaciones y reducciones de cuotas</div></div>
+          </div>
+          <p class="area-lead area-lead-emphasis"><strong>El objetivo: aplicar cada incentivo al que la empresa tiene derecho</strong> y sostener, ante cualquier control, los que ya aplica.</p>
+          <p class="area-lead"><strong>Ahorro.</strong> Cada derecho no aplicado (discapacidad, edad de jubilaci&oacute;n, IT de mayores de 62 a&ntilde;os, conversiones de contratos) se activa en las pr&oacute;ximas liquidaciones, y se reclama lo que el plazo legal a&uacute;n permite.</p>
+          <p class="area-lead"><strong>Conformidad.</strong> Cada bonificaci&oacute;n puede revisarse durante cuatro a&ntilde;os. Requisitos, exclusiones y mantenimiento del empleo se verifican para que ninguna termine en reintegro con recargo e intereses.</p>
+          <div class="area-foot">
+            <div class="imp2 rate-single">
+              <div class="imp2-card">
+                <div class="rate-row">
+                  <div><div class="imp2-rates"><b>525 &euro;</b></div><div class="imp2-sub">al mes como m&aacute;ximo por persona con discapacidad</div></div>
+                  <div><div class="imp2-rates"><b class="rate-mid">3 meses</b></div><div class="imp2-sub">para reclamar un incentivo no aplicado</div></div>
+                  <div><div class="imp2-rates"><b>4 a&ntilde;os</b></div><div class="imp2-sub">de revisi&oacute;n de los incentivos aplicados</div></div>
+                </div>
+                <div class="imp2-sub imp2-note">Lo no aplicado a tiempo se pierde, lo aplicado se revisa.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="area-card dark">
+          <div class="area-head">
+            <div class="area-ic"><i data-lucide="sun"></i></div>
+            <div class="area-htext"><div class="area-num">&Aacute;rea 4</div><div class="area-title">Contrataci&oacute;n estacional</div></div>
+          </div>
+          <p class="area-lead area-lead-emphasis"><strong>El objetivo: optimizar los costes sociales derivados de la estacionalidad,</strong> adaptando la cotizaci&oacute;n a las modalidades de contrataci&oacute;n y a los conceptos retributivos propios del sector hotelero.</p>
+          <p class="area-lead"><strong>Ahorro.</strong> Revisi&oacute;n de la cotizaci&oacute;n de los trabajadores fijos-discontinuos, de las bonificaciones vinculadas a la prolongaci&oacute;n de la temporada y de las cotizaciones adicionales por contratos de corta duraci&oacute;n.</p>
+          <p class="area-lead"><strong>Conformidad.</strong> Verificaci&oacute;n del tratamiento de las horas extraordinarias, los pluses salariales y extrasalariales, as&iacute; como de la correcta aplicaci&oacute;n de las bases y tipos de cotizaci&oacute;n seg&uacute;n la modalidad contractual.</p>
+          <div class="area-foot">
+            <div class="imp2 rate-single">
+              <div class="imp2-card">
+                <div class="rate-row">
+                  <div><div class="imp2-rates lab"><b>Estacionalidad</b></div><div class="imp2-sub">Fijos-discontinuos y periodos de actividad</div></div>
+                  <div><div class="imp2-rates lab"><b>Contrataci&oacute;n</b></div><div class="imp2-sub">Contratos cortos y cotizaciones adicionales</div></div>
+                  <div><div class="imp2-rates lab"><b>Retribuci&oacute;n</b></div><div class="imp2-sub">Horas extraordinarias, pluses y complementos</div></div>
+                </div>
+                <div class="imp2-sub imp2-note">Una cotizaci&oacute;n ajustada a la realidad operativa del sector hotelero.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
+  </section>
+
+<section class="slide" data-chapter="valeur">
+    <div class="slide-inner">
+        <div class="uis-main">
+          <h1 class="slide-title uis-title">Una solución ideal</h1>
+          <div class="uis-grid">
+            <div class="uis-item">
+              <div class="uis-ic"><i data-lucide="scan-search"></i></div>
+              <p>Revisión integral de la clasificación: códigos CNAE y diagnóstico 360º de los puestos, ocupaciones y tipos aplicados, sobre datos históricos y realidad operativa.</p>
+            </div>
+            <div class="uis-item">
+              <div class="uis-ic"><i data-lucide="file-search"></i></div>
+              <p>Revisión exhaustiva de los pagos delegados de IT, identificando los importes no compensados y las oportunidades de recuperación.</p>
+            </div>
+            <div class="uis-item">
+              <div class="uis-ic"><i data-lucide="calculator"></i></div>
+              <p>Cuantificación de los importes recuperables y de los ahorros recurrentes.</p>
+            </div>
+            <div class="uis-item">
+              <div class="uis-ic"><i data-lucide="landmark"></i></div>
+              <p>Gestión completa ante los organismos: solicitudes, requerimientos y defensa administrativa, hasta el reintegro efectivo y la corrección de las parametrizaciones.</p>
+            </div>
+            <div class="uis-item">
+              <div class="uis-ic"><i data-lucide="users"></i></div>
+              <p>Equipo de expertos con dedicación completa y capacidad de movilización inmediata.</p>
+            </div>
+            <div class="uis-item">
+              <div class="uis-ic"><i data-lucide="monitor-check"></i></div>
+              <p>Gobernanza clara: reporting periódico, trazabilidad de las posiciones, transparencia sobre los riesgos y herramientas digitales para el intercambio de información.</p>
+            </div>
+          </div>
+      </div>
+    </div>
+    <div class="uis-photo">
+      <img src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/magic-solucion.jpg" alt="Resort de Magic Hotel Group">
+    </div>
+    <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
+  </section>
+
+<section class="slide cover" data-chapter="divider">
+    <div class="cover-layout">
+      <div class="cover-left">
+        <div class="cover-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
+        <p class="divider-eyebrow">02</p>
+        <h1 class="cover-title">Metodolog&iacute;a de intervenci&oacute;n</h1>
+        <p class="cover-subtitle">Nuestro enfoque y sus beneficios</p>
+      </div>
+      <div class="cover-right"><img class="cover-image" src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/magic-div-metodologia.jpg" alt="Magic Hotel Group"></div>
+    </div>
+  </section>
+
+<section class="slide" data-chapter="planning">
+    <div class="slide-inner">
+      <h1 class="slide-title">Metodolog&iacute;a</h1>
+      <div class="ph-zones">
+        <div class="phz phz-a"><span class="phz-line"></span><span class="phz-label">Fase A <span class="phz-name">&middot; Diagn&oacute;stico y cuantificaci&oacute;n</span></span></div>
+        <div class="phz phz-b"><span class="phz-line"></span><span class="phz-label">Fase B <span class="phz-name">&middot; Regularizaci&oacute;n y recuperaci&oacute;n</span></span></div>
+      </div>
+      <div class="ph-grid">
+        <div class="ph a"><div class="ph-tag">Inicio</div><div class="ph-name">Encuadre</div><div class="ph-dur">ASAP</div><div class="ph-bar"></div><ul><li>Recolecci&oacute;n de la documentaci&oacute;n necesaria</li><li>Per&iacute;metro</li><li>Plan de trabajo</li><li>Calendario</li></ul><div class="ph-out"><b>Entregables</b>Listado de documentaci&oacute;n<br>Plan de proyecto y etapas<br></div></div>
+        <div class="ph a"><div class="ph-tag">Fase A1</div><div class="ph-name">Diagn&oacute;stico</div><div class="ph-dur">2 semanas</div><div class="ph-bar"></div><ul><li>Revisi&oacute;n de las pr&aacute;cticas actuales</li><li>CNAE aplicado</li><li>Tipos AT/EP</li><li>Cotizaciones abonadas</li><li>Pagos delegados de IT</li></ul><div class="ph-out"><b>Entregables</b>Informe de evaluaci&oacute;n jur&iacute;dica y t&eacute;cnica<br>Resumen de riesgos<br></div></div>
+        <div class="ph a"><div class="ph-tag">Fase A2</div><div class="ph-name">Validaci&oacute;n</div><div class="ph-dur">1 semana</div><div class="ph-bar"></div><ul><li>Determinaci&oacute;n de los cambios adecuados</li><li>C&oacute;digos CNAE apropiados</li><li>Revisi&oacute;n de las ocupaciones</li><li>Detecci&oacute;n de prestaciones de IT no compensadas</li></ul><div class="ph-out"><b>Entregables</b>Informe de an&aacute;lisis de clasificaci&oacute;n y prestaciones de IT<br>Documentaci&oacute;n de justificaci&oacute;n t&eacute;cnica<br></div></div>
+        <div class="ph a"><div class="ph-tag">Fase A3</div><div class="ph-name">Cuantificaci&oacute;n</div><div class="ph-dur">1 semana</div><div class="ph-bar"></div><ul><li>C&aacute;lculo de las sobrecotizaciones y de los importes recuperables, tanto en AT/EP como en pagos delegados de IT</li></ul><div class="ph-out"><b>Entregables</b>Informe de revisi&oacute;n de cotizaciones<br>Listado de regularizaciones identificadas<br></div></div>
+        <div class="ph b"><div class="ph-tag">Fase B5 &middot; WP5</div><div class="ph-name">Regularizaci&oacute;n</div><div class="ph-dur">2 semanas</div><div class="ph-bar"></div><ul><li>Presentaci&oacute;n de las solicitudes y defensa ante los organismos competentes</li></ul><div class="ph-out"><b>Entregables</b>Escritos jur&iacute;dicos listos<br>Informe sobre los procedimientos<br></div></div>
+        <div class="ph b"><div class="ph-tag">Fase B6 &middot; WP7</div><div class="ph-name">Recuperaci&oacute;n</div><div class="ph-dur">Seg&uacute;n la administraci&oacute;n</div><div class="ph-bar"></div><ul><li>Seguimiento hasta la recuperaci&oacute;n efectiva de los importes</li><li>Resoluci&oacute;n amistosa en caso de contestaci&oacute;n o acci&oacute;n contenciosa, pilotada por un despacho de abogados independientes, elegido de com&uacute;n acuerdo</li></ul><div class="ph-out"><b>Entregables</b>Informe de seguimiento de recuperaciones<br>Informe peri&oacute;dico de reembolsos<br>Informe final de resultados<br></div></div>
+      </div>
+      <div class="ph-trans"><strong>Fase transversal.</strong> Gesti&oacute;n integral del proceso, informes peri&oacute;dicos, transparencia y coordinaci&oacute;n entre todos los agentes implicados. Gesti&oacute;n y custodia documental, control de riesgos y cumplimiento normativo.</div>
+    </div>
+    <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
+  </section>
+
+<style>
+  .slide[data-chapter="calendario"] .rp-months { grid-template-columns: 18fr 31fr 15fr; }
+  .slide[data-chapter="calendario"] .rp-months span:nth-child(1) { background: #2f7ec2; border-radius: var(--radius-md) 0 0 0; }
+  .slide[data-chapter="calendario"] .rp-months span:nth-child(2) { background: #1c6aac; border-radius: 0; }
+  .slide[data-chapter="calendario"] .rp-months span:nth-child(3) { background: var(--blue-dark); border-radius: 0 var(--radius-md) 0 0; }
+  .slide[data-chapter="calendario"] .rp-chip.mh { background: var(--blue-dark); }
+  .slide[data-chapter="calendario"] .rp-foot .rp-dot.mh { background: var(--blue-dark); }
+  .slide[data-chapter="calendario"] .rp-bar.wp-encuadre { left: 0; width: 7.8%; }
+  .slide[data-chapter="calendario"] .rp-bar.wp-diagnostico { left: 7.8%; width: 31.3%; }
+  .slide[data-chapter="calendario"] .rp-bar.wp-validacion { left: 39.1%; width: 10.9%; }
+  .slide[data-chapter="calendario"] .rp-bar.wp-cuantificacion { left: 50%; width: 10.9%; }
+  .slide[data-chapter="calendario"] .rp-bar.wp-regularizacion { left: 60.9%; width: 29.7%; }
+  .slide[data-chapter="calendario"] .rp-bar.wp-recuperacion { left: 90.6%; width: 9.4%; border-radius: 6px 0 0 6px;
+    background: linear-gradient(90deg, #c3ced6, rgba(195,206,214,0)); box-shadow: none; }
+</style>
+<section class="slide" data-chapter="calendario">
+    <div class="slide-inner">
+      <h1 class="slide-title">Calendario y responsabilidades</h1>
+      <p class="content-paragraph lead-compact">Dos fases y seis lotes de trabajo, con el entregable de cada etapa, qui&eacute;n lo aporta y su fecha. La gesti&oacute;n transversal cubre toda la misi&oacute;n.</p>
+      <div class="rp">
+        <div class="rp-head">
+          <div class="rp-hlabel">Etapas &middot; entregables &middot; responsables</div>
+          <div class="rp-months"><span>Diciembre</span><span>Enero</span><span>Febrero</span></div>
+        </div>
+        <div class="rp-trans">
+          <div class="rp-translbl"><i data-lucide="repeat"></i>Gesti&oacute;n transversal</div>
+          <div class="rp-transbar"><span>Coordinaci&oacute;n, informes peri&oacute;dicos y custodia documental a lo largo de toda la misi&oacute;n</span></div>
+        </div>
+
+        <div class="rp-phase a">Fase A</div>
+        <div class="rp-wp">
+          <div class="rp-left">
+            <div class="rp-wpname">Encuadre <span class="rp-dur">ASAP</span></div>
+            <ul class="rp-del">
+              <li><span class="rp-chip bo">Ambos</span><span class="rp-txt">Kick-off</span><span class="rp-date">14.12</span></li>
+              <li><span class="rp-chip mh">Magic Hotel</span><span class="rp-txt">Transmisi&oacute;n de los documentos necesarios</span><span class="rp-date">15.12</span></li>
+              <li><span class="rp-chip ay">Ayming</span><span class="rp-txt">Transmisi&oacute;n del plan de trabajo, per&iacute;metro y calendario</span><span class="rp-date">18.12</span></li>
+            </ul>
+          </div>
+          <div class="rp-track"><div class="rp-bar a wp-encuadre"></div></div>
+        </div>
+        <div class="rp-wp">
+          <div class="rp-left">
+            <div class="rp-wpname">Diagn&oacute;stico <span class="rp-dur">2 semanas</span></div>
+            <ul class="rp-del">
+              <li><span class="rp-chip ay">Ayming</span><span class="rp-txt">Informe de evaluaci&oacute;n jur&iacute;dica y t&eacute;cnica, resumen de riesgos</span><span class="rp-date">04.01</span></li>
+              <li><span class="rp-chip bo">Ambos</span><span class="rp-txt">Punto de seguimiento n.&ordm; 1, Q&amp;A</span><span class="rp-date">07.01</span></li>
+            </ul>
+          </div>
+          <div class="rp-track"><div class="rp-bar a wp-diagnostico"></div></div>
+        </div>
+        <div class="rp-wp">
+          <div class="rp-left">
+            <div class="rp-wpname">Validaci&oacute;n <span class="rp-dur">1 semana</span></div>
+            <ul class="rp-del">
+              <li><span class="rp-chip mh">Magic Hotel</span><span class="rp-txt">Complementos de informaci&oacute;n y clarificaci&oacute;n de puestos de trabajo</span><span class="rp-date">08.01</span></li>
+              <li><span class="rp-chip ay">Ayming</span><span class="rp-txt">Propuesta de reclasificaci&oacute;n CNAE y de gesti&oacute;n de las prestaciones de IT</span><span class="rp-date">14.01</span></li>
+              <li><span class="rp-chip bo">Ambos</span><span class="rp-txt">Punto de seguimiento n.&ordm; 2, Q&amp;A</span><span class="rp-date">15.01</span></li>
+            </ul>
+          </div>
+          <div class="rp-track"><div class="rp-bar a wp-validacion"></div></div>
+        </div>
+        <div class="rp-wp">
+          <div class="rp-left">
+            <div class="rp-wpname">Cuantificaci&oacute;n <span class="rp-dur">1 semana</span></div>
+            <ul class="rp-del">
+              <li><span class="rp-chip ay">Ayming</span><span class="rp-txt">Informe de revisi&oacute;n de cotizaciones, listado de regularizaciones identificadas</span><span class="rp-date">21.01</span></li>
+            </ul>
+          </div>
+          <div class="rp-track"><div class="rp-bar a wp-cuantificacion"></div></div>
+        </div>
+
+        <div class="rp-phase b">Fase B</div>
+        <div class="rp-wp">
+          <div class="rp-left">
+            <div class="rp-wpname">Regularizaci&oacute;n <span class="rp-dur">2 semanas</span></div>
+            <ul class="rp-del">
+              <li><span class="rp-chip ay">Ayming</span><span class="rp-txt">Escritos jur&iacute;dicos listos, informe sobre los procedimientos</span><span class="rp-date">05.02</span></li>
+              <li><span class="rp-chip bo">Ambos</span><span class="rp-txt">Punto de seguimiento n.&ordm; 3, Q&amp;A</span><span class="rp-date">09.02</span></li>
+            </ul>
+          </div>
+          <div class="rp-track"><div class="rp-bar b wp-regularizacion"></div></div>
+        </div>
+        <div class="rp-wp">
+          <div class="rp-left">
+            <div class="rp-wpname">Recuperaci&oacute;n <span class="rp-dur">Seg&uacute;n la administraci&oacute;n</span></div>
+            <ul class="rp-del">
+              <li><span class="rp-chip ay">Ayming</span><span class="rp-txt">Informe de seguimiento de recuperaciones y de reembolsos</span><span class="rp-date">Seg&uacute;n la admin.</span></li>
+              <li><span class="rp-chip ay">Ayming</span><span class="rp-txt">Informe final de resultados</span><span class="rp-date">Seg&uacute;n la admin.</span></li>
+            </ul>
+          </div>
+          <div class="rp-track"><div class="rp-bar b wp-recuperacion"></div></div>
+        </div>
+      </div>
+      <div class="rp-foot">
+        <div class="rp-key"><span class="rp-dot ay"></span>Ayming</div>
+        <div class="rp-key"><span class="rp-dot mh"></span>MAGIC HOTEL GROUP</div>
+        <div class="rp-key"><span class="rp-dot bo"></span>Ambos, punto de seguimiento y Q&amp;A</div>
+      </div>
+    </div>
+    <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
+  </section>
+
+<section class="slide" data-chapter="informe">
+  <style>
+    .slide[data-chapter="informe"] .inf-intro { text-align: left; font-size: 14px; color: #4a5b68; line-height: 1.5; margin: -30px 0 var(--space-16); max-width: 1200px; }
+    .slide[data-chapter="informe"] .inf-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: var(--space-24); max-width: 1200px; margin: 0 auto; align-items: start; }
+    .slide[data-chapter="informe"] .inf-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-8); counter-reset: inf; }
+    .slide[data-chapter="informe"] .inf-list li { counter-increment: inf; display: flex; align-items: center; gap: var(--space-12); background: var(--bg-white); border: 1px solid #e9f0f5; border-radius: var(--radius-14); padding: var(--space-8) var(--space-14); box-shadow: 0 3px 12px rgba(var(--blue-dark-rgb), .05); font-size: 12.5px; line-height: 1.4; color: #3d4d5a; text-align: left; }
+    .slide[data-chapter="informe"] .inf-list li::before { content: counter(inf); flex-shrink: 0; width: 26px; height: 26px; border-radius: var(--radius-circle); background: var(--blue-primary); color: var(--bg-white); font-weight: var(--weight-bold); font-size: 12px; display: inline-flex; align-items: center; justify-content: center; }
+    .slide[data-chapter="informe"] .inf-side { display: flex; flex-direction: column; gap: var(--space-14); }
+    .slide[data-chapter="informe"] .inf-side .fee-table { margin-top: 0; font-size: .82rem; }
+    .slide[data-chapter="informe"] .inf-side .fee-table td, .slide[data-chapter="informe"] .inf-side .fee-table th { padding: 6px var(--space-12); }
+    .slide[data-chapter="informe"] .inf-side .fee-table th:first-child, .slide[data-chapter="informe"] .inf-side .fee-table td:first-child { text-align: left; }
+    .slide[data-chapter="informe"] .inf-side .fee-table th:not(:first-child), .slide[data-chapter="informe"] .inf-side .fee-table td:not(:first-child) { text-align: right; }
+    .slide[data-chapter="informe"] .inf-side .fee-table td:last-child { font-weight: var(--weight-semibold); color: #3d4d5a; }
+    .slide[data-chapter="informe"] .inf-side .fee-table tr.total td { background: var(--blue-dark); color: var(--bg-white); font-weight: var(--weight-bold); border-bottom: 0; }
+    .slide[data-chapter="informe"] .inf-caption { font-size: 11.5px; color: #6b7c88; font-style: italic; margin: -6px 0 0; text-align: left; }
+    .slide[data-chapter="informe"] .inf-future { background: var(--blue-dark); color: var(--bg-white); border-radius: var(--radius-xl); padding: var(--space-16) var(--space-20); text-align: left; box-shadow: 0 8px 24px rgba(var(--blue-dark-rgb), .18); }
+    .slide[data-chapter="informe"] .inf-future h4 { color: var(--bg-white); font-size: 14px; margin: 0 0 var(--space-8); }
+    .slide[data-chapter="informe"] .inf-future ul { list-style: none; margin: 0; padding: 0; }
+    .slide[data-chapter="informe"] .inf-future li { position: relative; padding-left: var(--space-16); margin-bottom: var(--space-6); font-size: 12.5px; line-height: 1.4; color: #eaf3f9; }
+    .slide[data-chapter="informe"] .inf-future li:last-child { margin-bottom: 0; }
+    .slide[data-chapter="informe"] .inf-future li::before { content: ''; position: absolute; left: 0; top: 6px; width: 6px; height: 6px; border-radius: var(--radius-circle); background: var(--blue-primary); }
+  </style>
+  <div class="slide-inner">
+    <h1 class="slide-title">Ejemplo de informe de evaluaci&oacute;n jur&iacute;dica y t&eacute;cnica</h1>
+    <p class="inf-intro">Para cada oportunidad de ahorro identificada sobre la base de las recomendaciones de abogados independientes y especializados, se elaborar&aacute; un informe de auditor&iacute;a (en formato PowerPoint) que detallar&aacute;:</p>
+    <div class="inf-grid">
+      <ol class="inf-list">
+        <li>La normativa vigente y las reglas de c&aacute;lculo aplicables.</li>
+        <li>El an&aacute;lisis de los criterios y m&eacute;todos de c&aacute;lculo actualmente utilizados por la empresa.</li>
+        <li>El fundamento de la oportunidad de optimizaci&oacute;n detectada, con ejemplos de las diferencias identificadas.</li>
+        <li>La cuantificaci&oacute;n estimada de los ahorros retroactivos y futuros (importe anual).</li>
+        <li>Las modalidades de implementaci&oacute;n de las optimizaciones.</li>
+        <li>La documentaci&oacute;n complementaria que deber&aacute; facilitarse a Ayming para profundizar el an&aacute;lisis y cuantificar los ahorros reales.</li>
+        <li>Los puntos de atenci&oacute;n identificados y los ajustes necesarios en la parametrizaci&oacute;n del sistema de n&oacute;minas.</li>
+      </ol>
+      <div class="inf-side">
+        <table class="fee-table">
+          <thead><tr><th>Oportunidades de optimizaci&oacute;n</th><th>Recuperaci&oacute;n hist&oacute;rica (4 a&ntilde;os)</th><th>Ahorro anual</th></tr></thead>
+          <tbody>
+            <tr><td>AT/EP (CNAE)</td><td>120 000 &euro;</td><td>30 000 &euro;</td></tr>
+            <tr><td>Incapacidad Temporal</td><td>80 000 &euro;</td><td>20 000 &euro;</td></tr>
+            <tr><td>Bonificaciones</td><td>10 000 &euro;</td><td>5 000 &euro;</td></tr>
+            <tr class="total"><td>Total</td><td>210 000 &euro;</td><td>55 000 &euro;</td></tr>
+          </tbody>
+        </table>
+        <p class="inf-caption">Ejemplo de cuadro resumen de las oportunidades de ahorro identificadas</p>
+        <div class="inf-future">
+          <h4>En relaci&oacute;n con los ahorros futuros:</h4>
+          <ul>
+            <li>Identificaci&oacute;n y cuantificaci&oacute;n de las oportunidades de ahorro futuro.</li>
+            <li>Recomendaciones sobre los ajustes necesarios en la parametrizaci&oacute;n del sistema de n&oacute;minas.</li>
+            <li>Propuesta de medidas correctivas para la correcta aplicaci&oacute;n de la normativa vigente.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
+</section>
+
+<section class="slide cover" data-chapter="divider">
+    <div class="cover-layout">
+      <div class="cover-left">
+        <div class="cover-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
+        <p class="divider-eyebrow">03</p>
+        <h1 class="cover-title">Herramientas y Tratamiento de Datos</h1>
+        <p class="cover-subtitle">Gesti&oacute;n y protecci&oacute;n de grandes vol&uacute;menes de datos confidenciales</p>
+      </div>
+      <div class="cover-right"><img class="cover-image" src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/magic-div-datos.jpg" alt="Magic Hotel Group"></div>
+    </div>
+  </section>
+
+<section class="slide" data-chapter="volumen">
+  <style>
+    /* Regles reprises du deck tratamiento-datos, portees sur cette slide. */
+    .slide[data-chapter="volumen"] .slide-inner > .slide-title + .content-paragraph {margin-top: -34px; margin-bottom: 30px; }
+    .slide[data-chapter="volumen"] .lead-tight {font-size: 13.5px; }
+    .slide[data-chapter="volumen"] .dt-ic {width: 36px; height: 36px; border-radius: var(--radius-circle); background: var(--blue-primary); display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .slide[data-chapter="volumen"] .dt-ic svg {width: 18px; height: 18px; color: var(--bg-white); }
+    .slide[data-chapter="volumen"] .vol-table {width: 100%; max-width: 1120px; margin: 0 auto; border-collapse: separate; border-spacing: 0 14px; }
+    .slide[data-chapter="volumen"] .vol-table th {font-size: var(--font-12); text-transform: uppercase; letter-spacing: .06em; color: #6b7d8a; font-weight: var(--weight-bold); text-align: left; padding: 0 var(--space-20); }
+    .slide[data-chapter="volumen"] .vol-table th.num {text-align: right; }
+    .slide[data-chapter="volumen"] .vol-table td {background: #f7fbfd; padding: var(--space-20) var(--space-20); font-size: var(--font-14); color: #3d4d5a; text-align: left; vertical-align: middle; }
+    .slide[data-chapter="volumen"] .vol-table td:first-child {border-radius: var(--radius-lg) 0 0 var(--radius-lg); font-weight: var(--weight-bold); color: var(--blue-dark); width: 26%; }
+    .slide[data-chapter="volumen"] .vol-table td:last-child {border-radius: 0 var(--radius-lg) var(--radius-lg) 0; text-align: right; font-size: 26px; font-weight: var(--weight-bold); color: var(--blue-dark); white-space: nowrap; width: 22%; }
+    .slide[data-chapter="volumen"] .vol-table tr.hl td {background: var(--blue-dark); color: rgba(255,255,255,.85); }
+    .slide[data-chapter="volumen"] .vol-table tr.hl td:first-child, .slide[data-chapter="volumen"] .vol-table tr.hl td:last-child {color: var(--bg-white); }
+    .slide[data-chapter="volumen"] .sec-row .dt-ic {width: 32px; height: 32px; }
+  </style>
+    <div class="slide-inner">
+      <h1 class="slide-title">Volumen de datos tratado cada mes</h1>
+      <p class="content-paragraph lead-tight">Volumen t&iacute;pico por l&iacute;nea de servicio, en equivalente de p&aacute;ginas A4 al mes.</p>
+      <table class="vol-table">
+        <thead><tr><th>Tipo de servicio</th><th>Informaci&oacute;n tratada</th><th class="num">P&aacute;ginas / mes</th></tr></thead>
+        <tbody>
+          <tr><td>Fiscalidad local</td><td>Informaci&oacute;n fiscal, ingresos, actividades confidenciales de la empresa</td><td>24&nbsp;000</td></tr>
+          <tr><td>Cr&eacute;ditos fiscales</td><td>Invenciones e informaci&oacute;n de I+D, informaci&oacute;n de salud</td><td>1&nbsp;200&nbsp;000</td></tr>
+          <tr class="hl"><td>Costes de RR.&nbsp;HH.</td><td>N&uacute;meros de la Seguridad Social, informaci&oacute;n de n&oacute;mina, informaci&oacute;n de salud</td><td>600&nbsp;000</td></tr>
+          <tr><td>Ingresos hospitalarios</td><td>Informaci&oacute;n de salud, datos personales de salud de pacientes</td><td>10&nbsp;000</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
+  </section>
+
+<section class="slide" data-chapter="seguridad-1">
+  <style>
+    /* Regles propres a cette slide. */
+    .slide[data-chapter="seguridad-1"] .slide-inner > .slide-title + .content-paragraph {margin-top: -34px; margin-bottom: 30px; }
+    .slide[data-chapter="seguridad-1"] .dt-card {background: var(--bg-white); border: 1px solid #e9f0f5; border-radius: var(--radius-xl); box-shadow: 0 6px 24px rgba(var(--blue-dark-rgb), .06); text-align: left; }
+    .slide[data-chapter="seguridad-1"] .dt-card h4 {font-size: 15px; color: var(--blue-dark); font-weight: var(--weight-bold); margin: 0 0 var(--space-10); display: flex; align-items: center; gap: var(--space-10); }
+    .slide[data-chapter="seguridad-1"] .dt-ic {width: 36px; height: 36px; border-radius: var(--radius-circle); background: var(--blue-primary); display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .slide[data-chapter="seguridad-1"] .dt-ic svg {width: 18px; height: 18px; color: var(--bg-white); }
+    .slide[data-chapter="seguridad-1"] .dt-list {list-style: none; margin: 0; padding: 0; text-align: left; }
+    .slide[data-chapter="seguridad-1"] .dt-list li {position: relative; padding-left: var(--space-16); margin-bottom: var(--space-8); font-size: 12.5px; color: #4a5b68; line-height: 1.45; text-align: left; }
+    .slide[data-chapter="seguridad-1"] .dt-list li::before {content: ''; position: absolute; left: 0; top: 7px; width: 5px; height: 5px; border-radius: var(--radius-circle); background: var(--blue-primary); }
+    .slide[data-chapter="seguridad-1"] .dt-list li:last-child {margin-bottom: 0; }
+    .slide[data-chapter="seguridad-1"] .dt-list strong {color: var(--blue-dark); }
+    .slide[data-chapter="seguridad-1"] .sec-rows {display: flex; flex-direction: column; gap: var(--space-8); max-width: 1200px; margin: 0 auto; }
+    .slide[data-chapter="seguridad-1"] .sec-row {display: grid; grid-template-columns: 190px 1fr; gap: var(--space-20); align-items: center; padding: var(--space-10) var(--space-18); }
+    .slide[data-chapter="seguridad-1"] .sec-row h4 {margin: 0; font-size: 14px; }
+    .slide[data-chapter="seguridad-1"] .sec-row .dt-ic {width: 32px; height: 32px; }
+    .slide[data-chapter="seguridad-1"] .sec-row .dt-list {column-count: 2; column-gap: var(--space-32); }
+    .slide[data-chapter="seguridad-1"] .sec-row .dt-list li {break-inside: avoid; margin-bottom: 5px; font-size: 12px; line-height: 1.4; }
+    .slide[data-chapter="seguridad-1"] .sec-3col .dt-card {padding: var(--space-18) var(--space-20); }
+  </style>
+    <div class="slide-inner">
+      <h1 class="slide-title">Protecci&oacute;n de los datos y de la infraestructura</h1>
+      <div class="sec-rows">
+        <div class="dt-card sec-row">
+          <h4><span class="dt-ic"><i data-lucide="lock"></i></span>Confidencialidad</h4>
+          <ul class="dt-list">
+            <li><strong>Solo los empleados autorizados pueden acceder a la informaci&oacute;n confidencial.</strong> Los derechos de acceso se conceden y se revisan mediante procesos rigurosos.</li>
+            <li>Todos los datos personales se tratan conforme al RGPD.</li>
+            <li>Nuestros equipos reciben formaci&oacute;n peri&oacute;dica sobre buenas pr&aacute;cticas de privacidad y seguridad.</li>
+          </ul>
+        </div>
+        <div class="dt-card sec-row">
+          <h4><span class="dt-ic"><i data-lucide="key-round"></i></span>Cifrado</h4>
+          <ul class="dt-list">
+            <li><strong>Todos los datos gestionados</strong> por Ayming en AWS, en Azure y en centros de datos <strong>se cifran sistem&aacute;ticamente</strong>, tanto en tr&aacute;nsito como en reposo, con algoritmos de cifrado reconocidos. Esto asegura una protecci&oacute;n s&oacute;lida frente a cualquier acceso o uso no autorizado.</li>
+            <li>Todos los discos duros internos de <strong>los port&aacute;tiles de nuestros empleados est&aacute;n cifrados</strong>.</li>
+            <li>Los ficheros est&aacute;n protegidos mediante una trazabilidad completa de su uso y de sus modificaciones.</li>
+          </ul>
+        </div>
+        <div class="dt-card sec-row">
+          <h4><span class="dt-ic"><i data-lucide="shield-check"></i></span>Ciberdefensa</h4>
+          <ul class="dt-list">
+            <li><strong>Servidores y PC est&aacute;n protegidos por soluciones EDR y antivirus.</strong></li>
+            <li>Expertos externos realizan <strong>pruebas de penetraci&oacute;n</strong> peri&oacute;dicas para evaluar la seguridad de nuestras aplicaciones y datos, con recomendaciones de mejora continua.</li>
+            <li>Hemos contratado <strong>una unidad externa de respuesta a incidentes</strong>, lista para intervenir de inmediato si nuestros equipos detectan cualquier actividad sospechosa en nuestra infraestructura.</li>
+          </ul>
+        </div>
+        <div class="dt-card sec-row">
+          <h4><span class="dt-ic"><i data-lucide="server"></i></span>Explotaci&oacute;n</h4>
+          <ul class="dt-list">
+            <li>Los dispositivos de copia de seguridad aseguran la integridad y la restauraci&oacute;n r&aacute;pida de los datos tras un incidente. Los procedimientos de restauraci&oacute;n se prueban con regularidad <strong>para preservar la integridad de los datos</strong>.</li>
+            <li><strong>Los servidores de Ayming los gestionan los equipos de TI internos de Ayming.</strong></li>
+            <li>Todos nuestros servidores funcionan con sistemas operativos adquiridos legalmente a nuestros proveedores y se mantienen al d&iacute;a con los parches de seguridad.</li>
+          </ul>
+        </div>
+        <div class="dt-card sec-row">
+          <h4><span class="dt-ic"><i data-lucide="network"></i></span>Redes</h4>
+          <ul class="dt-list">
+            <li>Nuestros servidores con conexiones externas est&aacute;n instalados en una DMZ.</li>
+            <li>Todos nuestros centros, entornos cloud y centros de datos est&aacute;n protegidos por <strong>cortafuegos robustos</strong>, configurados para detectar y bloquear intrusiones. Las interconexiones entre nuestros centros se aseguran mediante VPN cifradas.</li>
+            <li><strong>Solo los equipos inform&aacute;ticos de Ayming pueden conectarse a nuestra red interna.</strong></li>
+            <li>Los usuarios solo pueden acceder a la VPN con dispositivos suministrados y gestionados por Ayming. Para obtener la autorizaci&oacute;n, se realizan varios controles de seguridad en el momento de la conexi&oacute;n.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
+  </section>
+
+<section class="slide" data-chapter="certificaciones">
+  <style>
+    /* Regles propres a cette slide. */
+    .slide[data-chapter="certificaciones"] .slide-inner > .slide-title + .content-paragraph {margin-top: -34px; margin-bottom: 30px; }
+    .slide[data-chapter="certificaciones"] .lead-tight {font-size: 13.5px; }
+    .slide[data-chapter="certificaciones"] .cert-grid {display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-20); max-width: 1180px; width: 100%; margin: 0 auto; }
+    .slide[data-chapter="certificaciones"] .cert-card {padding: var(--space-24) var(--space-18); display: flex; flex-direction: column; align-items: center; gap: var(--space-12); text-align: center; }
+    .slide[data-chapter="certificaciones"] .cert-logo {height: 132px; display: flex; align-items: center; justify-content: center; }
+    .slide[data-chapter="certificaciones"] .cert-logo img {height: 132px; width: auto; }
+    .slide[data-chapter="certificaciones"] .cert-card h4 {margin: 0; justify-content: center; }
+    .slide[data-chapter="certificaciones"] .cert-card p {font-size: 13px; color: #4a5b68; line-height: 1.5; margin: 0; text-align: center; }
+  </style>
+    <div class="slide-inner">
+      <h1 class="slide-title">Nuestras certificaciones</h1>
+      <p class="content-paragraph lead-tight">Certificaciones verificadas por organismos externos.</p>
+      <div class="cert-grid">
+        <div class="cert-card">
+          <div class="cert-logo"><img src="https://ayming-france.github.io/assets/imagery/certifications/afaq-iso-27001.png" alt="ISO 27001"></div>
+          <h4>ISO/IEC&nbsp;27001:2022</h4>
+          <p>Sistema de gesti&oacute;n de la seguridad de la informaci&oacute;n. Ayming Francia est&aacute; certificada para el conjunto de sus actividades en Francia.</p>
+        </div>
+        <div class="cert-card">
+          <div class="cert-logo"><img src="https://ayming-france.github.io/assets/imagery/certifications/afaq-iso-9001.png" alt="ISO 9001"></div>
+          <h4>ISO&nbsp;9001:2015</h4>
+          <p>Sistema de gesti&oacute;n de la calidad, para la consultor&iacute;a de gesti&oacute;n y la edici&oacute;n y venta de software de gesti&oacute;n.</p>
+        </div>
+        <div class="cert-card">
+          <div class="cert-logo"><img src="https://ayming-france.github.io/assets/imagery/certifications/afaq-hds.png" alt="HDS"></div>
+          <h4>HDS</h4>
+          <p>Alojamiento de datos de salud certificado, a trav&eacute;s de Ayming Digital.</p>
+        </div>
+        <div class="cert-card">
+          <div class="cert-logo"><img src="https://ayming-france.github.io/assets/imagery/certifications/rse-iso-26000.png" alt="Engag&eacute; RSE ISO 26000"></div>
+          <h4>Engag&eacute; RSE, nivel Ejemplar</h4>
+          <p>Responsabilidad social de la empresa seg&uacute;n la norma ISO&nbsp;26000, certificada por AFNOR para el grupo Ayming.</p>
+        </div>
+      </div>
+    </div>
+    <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
+  </section>
+
+<section class="slide" data-chapter="flujo">
+  <!-- Nota del presentador: Todas las mutuas disponen normalmente de: Asesor&iacute;a T&eacute;cnica de Colaboradores (ATC). Departamento encargado de: resolver dudas de empresas y asesor&iacute;as; gestionar incidencias administrativas; revisar reclamaciones de deducciones; facilitar acceso a estad&iacute;sticas e informaci&oacute;n de absentismo. Acceso mediante oficinas virtuales. Las mutuas permiten consultar: procesos de IT; accidentes de trabajo; estad&iacute;sticas de absentismo; prestaciones; situaci&oacute;n de expedientes. -->
+  <style>
+    /* Regles reprises du head du deck tratamiento-datos, portees sur cette slide. */
+    .slide[data-chapter="flujo"] .slide-inner > .slide-title + .content-paragraph {margin-top: -34px; margin-bottom: 30px; }
+    .slide[data-chapter="flujo"] .lead-tight {font-size: 13.5px; }
+    .slide[data-chapter="flujo"] .fl-grid {display: grid; grid-template-columns: 262px 44px 160px 34px 1fr 44px 296px; gap: 0; max-width: 1200px; margin: 0 auto; align-items: center; text-align: left; }
+    .slide[data-chapter="flujo"] .fl-grid > .fl-col {align-self: stretch; }
+    .slide[data-chapter="flujo"] .fl-grid > .fl-col .fl-block {flex: 1; justify-content: center; }
+    .slide[data-chapter="flujo"] .fl-join {align-self: stretch; position: relative; }
+    .slide[data-chapter="flujo"] .fl-join svg {position: absolute; left: 0; width: 100%; top: 0; height: 100%; overflow: visible; }
+    .slide[data-chapter="flujo"] .fl-join path {fill: none; stroke: #8ea5b6; stroke-width: 1.6; stroke-linejoin: round; }
+    .slide[data-chapter="flujo"] .fl-tip {position: absolute; right: -1px; width: 0; height: 0; border-top: 5px solid transparent; border-bottom: 5px solid transparent; border-left: 8px solid #8ea5b6; transform: translateY(-50%); }
+    .slide[data-chapter="flujo"] .fl-team {display: flex; flex-direction: column; gap: 5px; margin-top: 4px; padding-top: 7px; border-top: 1px dashed #c9d8e3; }
+    .slide[data-chapter="flujo"] .fl-col {display: flex; flex-direction: column; gap: var(--space-10); }
+    .slide[data-chapter="flujo"] .fl-block {background: var(--bg-white); border: 1.5px solid #c9d8e3; border-radius: var(--radius-lg); box-shadow: 0 4px 16px rgba(var(--blue-dark-rgb), .05); padding: 6px; display: flex; flex-direction: column; gap: 5px; }
+    .slide[data-chapter="flujo"] .fl-head {border-radius: 8px; padding: 7px 10px; font-size: 11px; font-weight: var(--weight-bold); letter-spacing: .07em; text-transform: uppercase; color: var(--bg-white); text-align: center; }
+    .slide[data-chapter="flujo"] .fl-in {background: var(--blue-dark); }
+    .slide[data-chapter="flujo"] .fl-core {background: var(--blue-primary); }
+    .slide[data-chapter="flujo"] .fl-out {background: var(--gradient-green-end); }
+    .slide[data-chapter="flujo"] .fl-cell {background: #f5f9fb; border-radius: 7px; padding: 7px 10px; font-size: 12.5px; color: var(--blue-dark); font-weight: var(--weight-semibold); display: flex; align-items: center; justify-content: center; gap: 7px; text-align: center; line-height: 1.3; }
+    .slide[data-chapter="flujo"] .fl-cell svg {width: 15px; height: 15px; color: var(--blue-primary); flex-shrink: 0; }
+    .slide[data-chapter="flujo"] .fl-out ~ .fl-cell svg {color: var(--gradient-green-end); }
+    .slide[data-chapter="flujo"] .fl-block > .fl-cell {flex-shrink: 0; }
+    .slide[data-chapter="flujo"] .fl-share {justify-content: center; }
+    .slide[data-chapter="flujo"] .fl-pair {display: grid; grid-template-columns: 1fr 1fr; gap: 5px; }
+    .slide[data-chapter="flujo"] .fl-note {font-weight: 400; font-size: 11.5px; color: #5a6b78; background: transparent; padding: 2px 8px; }
+    .slide[data-chapter="flujo"] .fl-engine {padding: 6px; background: linear-gradient(135deg, rgba(0,174,239,.08), rgba(0,176,139,.08)); }
+    .slide[data-chapter="flujo"] .fl-steps {display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; }
+    .slide[data-chapter="flujo"] .fl-steps.two {grid-template-columns: 1fr 1fr; }
+    .slide[data-chapter="flujo"] .fl-steps span {background: var(--blue-primary); color: var(--bg-white); border-radius: 7px; padding: 7px 6px; font-size: 12px; font-weight: var(--weight-bold); display: flex; align-items: center; justify-content: center; gap: 6px; }
+    .slide[data-chapter="flujo"] .fl-steps span svg {width: 14px; height: 14px; }
+    .slide[data-chapter="flujo"] .fl-engine-body {background: var(--bg-white); border-radius: 8px; padding: var(--space-14) var(--space-10); text-align: center; }
+    .slide[data-chapter="flujo"] .fl-engine-body p {margin: 0; text-align: center; }
+    .slide[data-chapter="flujo"] .fl-engine-title {font-size: 19px; font-weight: var(--weight-bold); color: var(--blue-dark); }
+    .slide[data-chapter="flujo"] .fl-engine-sub {font-size: 12.5px; color: #5a6b78; margin-top: 3px !important; }
+    .slide[data-chapter="flujo"] .fl-engine-tools {font-size: 11.5px; margin-top: 6px !important; }
+    .slide[data-chapter="flujo"] .fl-life {max-width: 1200px; margin: var(--space-16) auto 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 18px; background: #f7fbfd; border-radius: var(--radius-lg); padding: 10px 16px; font-size: 12px; color: var(--blue-dark); }
+    .slide[data-chapter="flujo"] .fl-life span {display: inline-flex; align-items: center; gap: 6px; }
+    .slide[data-chapter="flujo"] .fl-life svg {width: 14px; height: 14px; color: var(--blue-primary); }
+    .slide[data-chapter="flujo"] .fl-life .todo svg {color: #d62828; }
+    .slide[data-chapter="flujo"] .fl-life-label {font-weight: var(--weight-bold); text-transform: uppercase; letter-spacing: .07em; font-size: 11px; color: #6b7d8a; }
+  </style>
+    <div class="slide-inner">
+      <h1 class="slide-title">El recorrido de sus datos</h1>
+      <p class="content-paragraph lead-tight">De los ficheros de Magic Hotel Group a los resultados, en un circuito cerrado y trazable.</p>
+      <div class="fl-grid">
+        <div class="fl-col">
+          <div class="fl-block">
+            <div class="fl-head fl-in">Estructura</div>
+            <div class="fl-cell"><i data-lucide="building-2"></i>Entidades, centros y CCC</div>
+            <div class="fl-cell"><i data-lucide="users"></i>Maestro hist&oacute;rico de empleados</div>
+          </div>
+          <div class="fl-block">
+            <div class="fl-head fl-in">N&oacute;mina y cotizaci&oacute;n</div>
+            <div class="fl-cell"><i data-lucide="file-spreadsheet"></i>Extracto de n&oacute;mina, 4 a&ntilde;os</div>
+            <div class="fl-pair"><div class="fl-cell"><i data-lucide="file-text"></i>RLC / RNT</div><div class="fl-cell"><i data-lucide="calculator"></i>Bases del SLD</div></div>
+          </div>
+          <div class="fl-block">
+            <div class="fl-head fl-in">IT y Mutuas</div>
+            <div class="fl-cell"><i data-lucide="stethoscope"></i>Prestaciones en pago delegado</div>
+            <div class="fl-pair"><div class="fl-cell"><i data-lucide="handshake"></i>Convenios</div><div class="fl-cell"><i data-lucide="file-text"></i>FIE / FIER</div></div>
+            <div class="fl-cell"><i data-lucide="monitor-smartphone"></i>Oficina virtual de mutua</div>
+          </div>
+        </div>
+
+        <div class="fl-join"><svg viewBox="0 0 40 300" preserveAspectRatio="none"><path d="M0 50 H20 V250 H0 M0 150 H40" vector-effect="non-scaling-stroke"/></svg><span class="fl-tip" style="top:50%"></span></div>
+
+        <div class="fl-block fl-share">
+          <div class="fl-head fl-core">Recepci&oacute;n segura</div>
+          <div class="fl-cell"><i data-lucide="folder-lock"></i>Ayming&nbsp;Share</div>
+        </div>
+
+        <div class="fl-join fl-link"><svg viewBox="0 0 40 300" preserveAspectRatio="none"><path d="M0 150 H40" vector-effect="non-scaling-stroke"/></svg><span class="fl-tip" style="top:50%"></span></div>
+
+        <div class="fl-block fl-engine">
+          <div class="fl-steps"><span><i data-lucide="list-filter"></i>Normalizar</span><span><i data-lucide="git-merge"></i>Cruzar</span><span><i data-lucide="scan-search"></i>Controlar</span></div>
+          <div class="fl-engine-body">
+            <p class="fl-engine-title">Plataforma de datos Ayming</p>
+            <p class="fl-engine-sub">Nivel&nbsp;1, operativa en 1&nbsp;semana</p>
+            <p class="fl-engine-tools">MyUrobot, My&nbsp;Expert&nbsp;Data</p>
+          </div>
+          <div class="fl-steps two"><span><i data-lucide="sigma"></i>Cuantificar</span><span><i data-lucide="file-check-2"></i>Documentar</span></div>
+          <div class="fl-team">
+            <div class="fl-pair"><div class="fl-cell"><i data-lucide="briefcase"></i>Consultores</div><div class="fl-cell"><i data-lucide="database"></i>Analistas de datos</div></div>
+            <div class="fl-cell fl-note">Equipo de la misi&oacute;n, acceso autorizado por su responsable</div>
+          </div>
+        </div>
+
+        <div class="fl-join fl-fan"><svg viewBox="0 0 40 300" preserveAspectRatio="none"><path d="M0 150 H20 M40 50 H20 V250 H40" vector-effect="non-scaling-stroke"/></svg><span class="fl-tip" style="top:16.67%"></span><span class="fl-tip" style="top:50%"></span><span class="fl-tip" style="top:83.33%"></span></div>
+
+        <div class="fl-col">
+          <div class="fl-block">
+            <div class="fl-head fl-out">Diagn&oacute;stico</div>
+            <div class="fl-cell"><i data-lucide="file-search"></i>Informe de evaluaci&oacute;n jur&iacute;dica y t&eacute;cnica</div>
+            <div class="fl-cell"><i data-lucide="triangle-alert"></i>Resumen de riesgos</div>
+          </div>
+          <div class="fl-block">
+            <div class="fl-head fl-out">Cuantificaci&oacute;n</div>
+            <div class="fl-cell"><i data-lucide="chart-column"></i>Informe de revisi&oacute;n de cotizaciones</div>
+            <div class="fl-cell"><i data-lucide="list-checks"></i>Listado de regularizaciones</div>
+          </div>
+          <div class="fl-block">
+            <div class="fl-head fl-out">Recuperaci&oacute;n</div>
+            <div class="fl-cell"><i data-lucide="scale"></i>Escritos jur&iacute;dicos</div>
+            <div class="fl-cell"><i data-lucide="receipt"></i>Seguimiento de reembolsos</div>
+          </div>
+        </div>
+      </div>
+      <div class="fl-life">
+        <span class="fl-life-label">Ciclo de vida</span>
+        <span><i data-lucide="map-pin"></i>Alojamiento en la UE</span>
+        <span><i data-lucide="key-round"></i>Cifrado en tr&aacute;nsito y en reposo</span>
+        <span><i data-lucide="history"></i>Trazabilidad completa</span>
+        <span><i data-lucide="trash-2"></i>Destrucci&oacute;n al cierre de la misi&oacute;n</span>
+      </div>
+    </div>
+    <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
+  </section>
+
+<section class="slide cover" data-chapter="divider">
+    <div class="cover-layout">
+      <div class="cover-left">
+        <div class="cover-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
+        <p class="divider-eyebrow">04</p>
+        <h1 class="cover-title">Presentaci&oacute;n de Ayming</h1>
+        <p class="cover-subtitle">Nuestras referencias y presencia internacional</p>
+      </div>
+      <div class="cover-right"><img class="cover-image" src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/magic-div-ayming.jpg" alt="Magic Hotel Group"></div>
+    </div>
+  </section>
+
+<section class="slide" data-chapter="hr-intl-pruebas">
+    <div class="slide-inner">
+      <h1 class="slide-title">Nuestra estrategia en marcha, tres ejemplos</h1>
+      <p class="content-paragraph lead-compact">No solo esta oferta funciona así: tres ejemplos del grupo, en servicios gestionados, software y consultoría.</p>
+      <div class="pruebas-grid">
+        <div class="pruebas-card p1">
+          <img class="pruebas-banner" src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/pruebas-at-declaracion.jpg" alt="Declaración de un incidente desde el móvil">
+          <div class="pruebas-body">
+            <span class="pruebas-chip">Servicios gestionados</span>
+            <h3>Declaraciones de accidentes en 28+ países</h3>
+            <p>Ayming International declara con los formularios y sistemas locales de cada país: Net-entreprises en Francia, Sistema Delt@ y CoNTA en España, la denuncia INAIL en Italia.</p>
+          </div>
+        </div>
+        <div class="pruebas-card p3">
+          <img class="pruebas-banner" src="https://ayming-france.github.io/assets/imagery/dat/add-on-international.jpg" alt="Auditoría internacional">
+          <div class="pruebas-body">
+            <span class="pruebas-chip">Software</span>
+            <h3>Auditorías e inspecciones HSE</h3>
+            <p>Un mismo módulo de auditoría aplicado país por país, alineado con los referenciales internacionales ISO 45001 e ISO 14001.</p>
+          </div>
+        </div>
+        <div class="pruebas-card p2">
+          <img class="pruebas-banner" src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/pruebas-medioambiente.jpg?v=4" alt="Agrónomo en el campo con el móvil">
+          <div class="pruebas-body">
+            <span class="pruebas-chip">Consultoría</span>
+            <h3>Sostenibilidad y medio ambiente</h3>
+            <p>Visión internacional con enfoque local: impuestos medioambientales, certificados de ahorro energético, ayudas y reporting ESG conforme a CSRD.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
+  </section>
+
+<section class="slide" data-chapter="hr-intl-espana">
+    <div class="slide-inner">
+      <div class="ancrage-layout">
+        <div class="ancrage-text">
+          <h1 class="slide-title title-espana">Beneficiarse de la cercanía y la experiencia local necesaria...</h1>
+          <p>Nuestros equipos acompañan a nuestros clientes en su día a día apoyándose en un <strong>ecosistema de profesionales</strong> en todo el país: despachos de abogados independientes especializados en seguridad social, graduados sociales, expertos contables y médicos independientes, con presencia en Madrid, Barcelona y Valencia.</p>
+        </div>
+        <div class="ancrage-map">
+          <img src="https://ayming-france.github.io/assets/maps/spain-map.svg" alt="España" />
+        </div>
+      </div>
+    </div>
+    <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
+  </section>
+
+<section class="slide" data-chapter="implantation">
+    <div class="slide-inner">
+      <h1 class="slide-title title-implantacion">... con la fuerza de todo el equipo Ayming&nbsp;International&nbsp;HR, líder europeo en costes sociales</h1>
+      <div class="implantation-container">
+        <img src="https://ayming-france.github.io/assets/maps/eu-map-es.svg" alt="Europa" class="implantation-eu">
+      </div>
+      <div class="impl-stats">
+        <div class="impl-stat"><div class="impl-stat-num">95</div><div class="impl-stat-label">Consultores en costes sociales</div></div>
+        <div class="impl-stat"><div class="impl-stat-num">250M€</div><div class="impl-stat-label">Recuperados para nuestros clientes de RR. HH.</div></div>
+        <div class="impl-stat"><div class="impl-stat-num">40</div><div class="impl-stat-label">Años de experiencia</div></div>
+        <div class="impl-stat"><div class="impl-stat-num">65M€</div><div class="impl-stat-label">Facturados de costes sociales</div></div>
+      </div>
+    </div>
+    <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
+  </section>
+
+<section class="slide" data-chapter="cobertura">
+    <div class="slide-inner">
+      <h1 class="slide-title">Nuestros servicios de RR.&nbsp;HH., país por país</h1>
+      <p class="content-paragraph">Cinco especialidades de RR.&nbsp;HH. en seis mercados europeos, atendidos por un equipo local que domina su normativa y su administración.</p>
+
+      <div class="cob-matrix">
+        <div class="cob-corner"><span>Especialidad RR. HH.</span></div>
+        <div class="cob-head">
+          <span class="cob-flag"><svg viewBox="0 0 3 2" preserveAspectRatio="none"><rect width="1" height="2" x="0" fill="#0055A4"></rect><rect width="1" height="2" x="1" fill="#ffffff"></rect><rect width="1" height="2" x="2" fill="#EF4135"></rect></svg></span>
+          <b>FRANCIA</b><i>5 servicios</i>
+        </div>
+        <div class="cob-head">
+          <span class="cob-flag"><svg viewBox="0 0 3 2" preserveAspectRatio="none"><rect width="3" height="0.5" y="0" fill="#AA151B"></rect><rect width="3" height="1" y="0.5" fill="#F1BF00"></rect><rect width="3" height="0.5" y="1.5" fill="#AA151B"></rect></svg></span>
+          <b>ESPAÑA</b><i>5 servicios</i>
+        </div>
+        <div class="cob-head">
+          <span class="cob-flag"><svg viewBox="0 0 3 2" preserveAspectRatio="none"><rect width="3" height="2" fill="#FF0000"></rect><rect width="1.2" height="2" fill="#006600"></rect><circle cx="1.2" cy="1" r="0.36" fill="#FFD700" stroke="#ffffff" stroke-width="0.06"></circle></svg></span>
+          <b>PORTUGAL</b><i>3 servicios</i>
+        </div>
+        <div class="cob-head">
+          <span class="cob-flag"><svg viewBox="0 0 3 2" preserveAspectRatio="none"><rect width="3" height="0.667" y="0" fill="#1a1a1a"></rect><rect width="3" height="0.667" y="0.667" fill="#DD0000"></rect><rect width="3" height="0.666" y="1.334" fill="#FFCE00"></rect></svg></span>
+          <b>ALEMANIA</b><i>3 servicios</i>
+        </div>
+        <div class="cob-head">
+          <span class="cob-flag"><svg viewBox="0 0 3 2" preserveAspectRatio="none"><rect width="1" height="2" x="0" fill="#009246"></rect><rect width="1" height="2" x="1" fill="#ffffff"></rect><rect width="1" height="2" x="2" fill="#CE2B37"></rect></svg></span>
+          <b>ITALIA</b><i>4 servicios</i>
+        </div>
+        <div class="cob-head">
+          <span class="cob-flag"><svg viewBox="0 0 3 2" preserveAspectRatio="none"><rect width="1" height="2" x="0" fill="#1a1a1a"></rect><rect width="1" height="2" x="1" fill="#FDDA24"></rect><rect width="1" height="2" x="2" fill="#EF3340"></rect></svg></span>
+          <b>BÉLGICA</b><i>3 servicios</i>
+        </div>
+
+        <div class="cob-label"><span class="cob-ic"><i data-lucide="shield-alert"></i></span><strong>Prevención de riesgos</strong></div>
+        <div class="cob-cell"><span class="cob-dot"><i data-lucide="check"></i></span></div>
+        <div class="cob-cell"><span class="cob-dot"><i data-lucide="check"></i></span></div>
+        <div class="cob-cell"><span class="cob-dot"><i data-lucide="check"></i></span></div>
+        <div class="cob-cell"><span class="cob-dot"><i data-lucide="check"></i></span></div>
+        <div class="cob-cell"><span class="cob-dot"><i data-lucide="check"></i></span></div>
+        <div class="cob-cell"><span class="cob-none"></span></div>
+
+        <div class="cob-label"><span class="cob-ic"><i data-lucide="hard-hat"></i></span><strong>Accidentes de trabajo y enfermedades profesionales</strong></div>
+        <div class="cob-cell"><span class="cob-dot"><i data-lucide="check"></i></span></div>
+        <div class="cob-cell"><span class="cob-dot"><i data-lucide="check"></i></span></div>
+        <div class="cob-cell"><span class="cob-none"></span></div>
+        <div class="cob-cell"><span class="cob-none"></span></div>
+        <div class="cob-cell"><span class="cob-dot"><i data-lucide="check"></i></span></div>
+        <div class="cob-cell"><span class="cob-none"></span></div>
+
+        <div class="cob-label"><span class="cob-ic"><i data-lucide="euro"></i></span><strong>Costes y cotizaciones de RR.&nbsp;HH.</strong></div>
+        <div class="cob-cell"><span class="cob-dot"><i data-lucide="check"></i></span></div>
+        <div class="cob-cell"><span class="cob-dot"><i data-lucide="check"></i></span></div>
+        <div class="cob-cell"><span class="cob-none"></span></div>
+        <div class="cob-cell"><span class="cob-none"></span></div>
+        <div class="cob-cell"><span class="cob-none"></span></div>
+        <div class="cob-cell"><span class="cob-dot"><i data-lucide="check"></i></span></div>
+
+        <div class="cob-label"><span class="cob-ic"><i data-lucide="landmark"></i></span><strong>Ayudas y subvenciones de RR.&nbsp;HH.</strong></div>
+        <div class="cob-cell"><span class="cob-dot"><i data-lucide="check"></i></span></div>
+        <div class="cob-cell"><span class="cob-soon"><i data-lucide="plus"></i></span></div>
+        <div class="cob-cell"><span class="cob-dot"><i data-lucide="check"></i></span></div>
+        <div class="cob-cell"><span class="cob-dot"><i data-lucide="check"></i></span></div>
+        <div class="cob-cell"><span class="cob-dot"><i data-lucide="check"></i></span></div>
+        <div class="cob-cell"><span class="cob-soon"><i data-lucide="plus"></i></span></div>
+
+        <div class="cob-label"><span class="cob-ic"><i data-lucide="calendar-clock"></i></span><strong>Bajas laborales</strong></div>
+        <div class="cob-cell"><span class="cob-dot"><i data-lucide="check"></i></span></div>
+        <div class="cob-cell"><span class="cob-soon"><i data-lucide="plus"></i></span></div>
+        <div class="cob-cell"><span class="cob-soon"><i data-lucide="plus"></i></span></div>
+        <div class="cob-cell"><span class="cob-soon"><i data-lucide="plus"></i></span></div>
+        <div class="cob-cell"><span class="cob-soon"><i data-lucide="plus"></i></span></div>
+        <div class="cob-cell"><span class="cob-soon"><i data-lucide="plus"></i></span></div>
+      </div>
+
+      <div class="cob-legend">
+        <span><span class="cob-dot"><i data-lucide="check"></i></span> Disponible</span>
+        <span><span class="cob-soon"><i data-lucide="plus"></i></span> Bajo petición</span>
+        <span><span class="cob-none"></span> Sin actividad en este país por el momento</span>
+      </div>
+    </div>
+    <div class="company-logo"><img src="https://ayming-france.github.io/assets/logos/ayming-logo.png" alt="Ayming"></div>
+  </section>
+
+<section class="slide" data-chapter="clientes">
+    <style>
+      .slide[data-chapter="clientes"] .cl2-group { margin-top: var(--space-24); }
+      .slide[data-chapter="clientes"] .cl2-head { border-bottom: 1px solid rgba(var(--blue-primary-rgb), .35); padding-bottom: var(--space-6); }
+      .slide[data-chapter="clientes"] .cl2-head h3 { margin: 0; color: var(--blue-primary); font-size: var(--font-18); font-weight: 600; }
+      .slide[data-chapter="clientes"] .cl2-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: var(--space-10) var(--space-16); margin-top: var(--space-12); }
+      .slide[data-chapter="clientes"] .cl2-logo { height: 72px; display: flex; align-items: center; justify-content: center; background: #fff; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,.06); }
+      .slide[data-chapter="clientes"] .cl2-logo img { max-height: 40px; max-width: 72%; width: auto; object-fit: contain; }
+      .slide[data-chapter="clientes"] .cl2-logo.sq img { transform: scale(1.5); }
+    </style>
+    <div class="slide-inner">
+      <h1 class="slide-title">Algunos de nuestros clientes</h1>
+      <div class="cl2-group">
+        <div class="cl2-head"><h3>Grupo Ayming</h3></div>
+        <div class="cl2-grid">
+            <div class="cl2-logo"><img src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/clientes/accor.svg" alt="Accor"></div>
+            <div class="cl2-logo"><img src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/clientes/conforama.svg" alt="Conforama"></div>
+            <div class="cl2-logo"><img src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/clientes/toyota.svg" alt="Toyota"></div>
+            <div class="cl2-logo"><img src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/clientes/sodexo.svg" alt="Sodexo"></div>
+            <div class="cl2-logo"><img src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/clientes/securitas.svg" alt="Securitas"></div>
+            <div class="cl2-logo sq"><img src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/clientes/renault.svg" alt="Renault"></div>
+            <div class="cl2-logo"><img src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/clientes/brico-depot.svg" alt="Brico D&eacute;p&ocirc;t"></div>
+            <div class="cl2-logo"><img src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/clientes/philips.svg" alt="Philips"></div>
+            <div class="cl2-logo sq"><img src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/clientes/burger-king.svg" alt="Burger King"></div>
+            <div class="cl2-logo"><img src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/clientes/auchan.svg" alt="Auchan"></div>
+            <div class="cl2-logo"><img src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/clientes/salomon.svg" alt="Salomon"></div>
+        </div>
+      </div>
+      <div class="cl2-group">
+        <div class="cl2-head"><h3>Ayming Espa&ntilde;a</h3></div>
+        <div class="cl2-grid">
+            <div class="cl2-logo"><img src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/clientes/pg.svg" alt="P&amp;G"></div>
+            <div class="cl2-logo"><img src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/clientes/cabify.png" alt="Cabify"></div>
+            <div class="cl2-logo"><img src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/clientes/nippon-gases.png" alt="Nippon Gases"></div>
+            <div class="cl2-logo"><img src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/clientes/schreiber.png" alt="Schreiber"></div>
+            <div class="cl2-logo"><img src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/clientes/atsistemas.png" alt="atsistemas"></div>
+            <div class="cl2-logo"><img src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/clientes/mondelez.svg" alt="Mondel&#275;z International"></div>
+            <div class="cl2-logo"><img src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/clientes/navantia.png" alt="Navantia"></div>
+            <div class="cl2-logo"><img src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/clientes/lilly.svg" alt="Lilly"></div>
+            <div class="cl2-logo sq"><img src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/clientes/el-corte-ingles.svg" alt="El Corte Ingl&eacute;s"></div>
+            <div class="cl2-logo"><img src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/clientes/capgemini.svg" alt="Capgemini"></div>
+        </div>
+      </div>
+    </div>
+    <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
+  </section>
+
+<section class="slide" data-chapter="equipo">
+    <div class="slide-inner">
+      <h1 class="slide-title">Equipo del proyecto</h1>
+      <p class="content-paragraph equipo-lead">Equipo hispanohablante para el trabajo de campo y la relaci&oacute;n con la administraci&oacute;n, con direcci&oacute;n desde la pr&aacute;ctica de RR. HH. internacional. Cuando se requiere una experiencia jur&iacute;dica, Ayming recurre a un despacho de abogados independientes, elegido de com&uacute;n acuerdo.</p>
+      <div class="equipo-grid">
+        <div class="equipo-card">
+          <div class="equipo-head">
+            <div>
+              <div class="equipo-name">Olivier Meynard</div>
+              <div class="equipo-role">Director del proyecto</div>
+            </div>
+            <div class="equipo-photo"><img src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/equipo-olivier-cut-v2.png?v=1" alt="Olivier Meynard"></div>
+          </div>
+          <ul class="equipo-bullets">
+            <li>32 a&ntilde;os de experiencia en consultor&iacute;a internacional.</li>
+            <li>Ingeniero, especializado en centros de servicios, costes y regulatorio.</li>
+            <li>Director Asociado Internacional de Ayming.</li>
+            <li>Ubicaci&oacute;n: Par&iacute;s.</li>
+            <li>Dedicaci&oacute;n: 20 %.</li>
+          </ul>
+        </div>
+        <div class="equipo-card">
+          <div class="equipo-head">
+            <div>
+              <div class="equipo-name">Jos&eacute; Encarnaci&oacute;n Saiter</div>
+              <div class="equipo-role">Engagement Lead</div>
+            </div>
+            <div class="equipo-photo"><img src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/equipo-jose-cut-v2.png?v=1" alt="Jos&eacute; Encarnaci&oacute;n Saiter"></div>
+          </div>
+          <ul class="equipo-bullets">
+            <li>Interlocutor &uacute;nico de la misi&oacute;n.</li>
+            <li>En Ayming desde 2019, entre las ofertas de RR. HH. y la pr&aacute;ctica digital (Acciline+).</li>
+            <li>M&aacute;ster en Relaciones Internacionales.</li>
+            <li>Ubicaci&oacute;n: Toulouse.</li>
+            <li>Dedicaci&oacute;n: 50 %.</li>
+          </ul>
+        </div>
+        <div class="equipo-card">
+          <div class="equipo-head">
+            <div>
+              <div class="equipo-name">Nicolas Bouskela</div>
+              <div class="equipo-role">Especialista en Optimizaci&oacute;n de costes sociales</div>
+            </div>
+            <div class="equipo-photo"><img src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/equipo-nicolas-cut-v2.png?v=1" alt="Nicolas Bouskela"></div>
+          </div>
+          <ul class="equipo-bullets">
+            <li>4 a&ntilde;os de experiencia en consultor&iacute;a, especializado en costes laborales y Seguridad Social.</li>
+            <li>Revisi&oacute;n y optimizaci&oacute;n de cotizaciones por AT/EP, gesti&oacute;n y recuperaci&oacute;n de pagos delegados, aplicaci&oacute;n de bonificaciones/reducciones.</li>
+            <li>Auditor&iacute;a de RRHH y n&oacute;mina.</li>
+            <li>Ubicaci&oacute;n: Lisboa.</li>
+            <li>Dedicaci&oacute;n: completa.</li>
+          </ul>
+        </div>
+        <div class="equipo-card">
+          <div class="equipo-head">
+            <div>
+              <div class="equipo-name">Axel Mart&iacute;nez</div>
+              <div class="equipo-role">Analista de datos y n&oacute;mina</div>
+            </div>
+            <div class="equipo-photo"><img src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/equipo-axel-cut-v2.png?v=1" alt="Axel Mart&iacute;nez"></div>
+          </div>
+          <ul class="equipo-bullets">
+            <li>Experto en an&aacute;lisis de datos y n&oacute;mina.</li>
+            <li>5 a&ntilde;os en an&aacute;lisis estad&iacute;stico, con experiencia en el sector del transporte.</li>
+            <li>Formaci&oacute;n en estad&iacute;stica (IUT de Grenoble).</li>
+            <li>Ubicaci&oacute;n: Lyon.</li>
+            <li>Dedicaci&oacute;n: 30 %.</li>
+          </ul>
+        </div>
+        <div class="equipo-card">
+          <div class="equipo-head">
+            <div>
+              <div class="equipo-name">Maddalena Iadarola</div>
+              <div class="equipo-role">Consultora</div>
+            </div>
+            <div class="equipo-photo"><img src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/equipo-maddalena-cut-v2.png?v=1" alt="Maddalena Iadarola"></div>
+          </div>
+          <ul class="equipo-bullets">
+            <li>M&aacute;s de 5 a&ntilde;os de experiencia.</li>
+            <li>M&aacute;ster en Relaciones Internacionales.</li>
+            <li>Ubicaci&oacute;n: Lyon / Mil&aacute;n.</li>
+            <li>Dedicaci&oacute;n: completa.</li>
+          </ul>
+        </div>
+        <div class="equipo-card">
+          <div class="equipo-head">
+            <div>
+              <div class="equipo-name">Abogado contencioso-administrativo</div>
+              <div class="equipo-role">Simmons &amp; Simmons, despacho independiente con oficina en Madrid, elegido de com&uacute;n acuerdo</div>
+            </div>
+            <div class="equipo-icon"><i data-lucide="landmark"></i></div>
+          </div>
+          <ul class="equipo-bullets">
+            <li>Carmen Torres, socia del &aacute;rea laboral en Madrid.</li>
+            <li>18 a&ntilde;os en derecho laboral y litigios complejos, reconocida por Chambers y Legal 500.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
+  </section>
+
+<section class="slide cover" data-chapter="divider">
+    <div class="cover-layout">
+      <div class="cover-left">
+        <div class="cover-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
+        <p class="divider-eyebrow">05</p>
+        <h1 class="cover-title">Oferta econ&oacute;mica</h1>
+        <p class="cover-subtitle">Honorarios exclusivamente a &eacute;xito</p>
+      </div>
+      <div class="cover-right"><img class="cover-image" src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/magic-div-oferta.jpg" alt="Magic Hotel Group"></div>
+    </div>
+  </section>
+
+<section class="slide" data-chapter="oferta">
+    <div class="slide-inner">
+      <h1 class="slide-title">Oferta económica</h1>
+      <p class="content-paragraph lead-tight">Nuestro modelo de remuneración se basa en honorarios de éxito sobre las economías generadas.</p>
+      <div class="oferta-grid">
+        <div class="oferta-col">
+          <table class="fee-table">
+            <thead><tr><th>Importe total de las economías generadas</th><th>% Honorarios</th></tr></thead>
+            <tbody>
+              <tr><td>Hasta 500.000 €</td><td>20 %</td></tr>
+              <tr><td>De 500.001 € hasta 1.000.000 €</td><td>17 %</td></tr>
+              <tr><td>De 1.000.001 € hasta 2.000.000 €</td><td>14 %</td></tr>
+              <tr><td>Más de 2.000.000 €</td><td>10 %</td></tr>
+            </tbody>
+          </table>
+          <div class="scenarios-block">
+            <p class="scenarios-label">Los cinco escenarios del pliego</p>
+            <table class="scenarios-table">
+              <thead><tr><th>Economías realizadas</th><th>Honorarios</th><th>Valor neto conservado por Magic Hotel Group</th></tr></thead>
+              <tbody>
+                <tr><td>100.000 €</td><td>20.000 €</td><td>80.000 €</td></tr>
+                <tr><td>250.000 €</td><td>50.000 €</td><td>200.000 €</td></tr>
+                <tr><td>500.000 €</td><td>100.000 €</td><td>400.000 €</td></tr>
+                <tr><td>1.000.000 €</td><td>185.000 €</td><td>815.000 €</td></tr>
+                <tr><td>2.000.000 €</td><td>325.000 €</td><td>1.675.000 €</td></tr>
+              </tbody>
+            </table>
+            <p class="scenarios-caption">Tipo efectivo decreciente: del 20 % al 16,3 % en el escenario más alto.</p>
+          </div>
+        </div>
+        <div class="oferta-col">
+          <div class="fee-note">
+            <p>Definición de la noción de "economías generadas"</p>
+            <ol>
+              <li>Todos los abonos o créditos confirmados por la Administración, así como los importes recuperados por Ayming correspondientes a periodos anteriores.</li>
+              <li>Para las regularizaciones iniciadas por Ayming que generan efectos futuros, la remuneración de Ayming estará limitada al equivalente de 2 años de ahorro.</li>
+            </ol>
+          </div>
+          <div class="fee-example">
+            <p>Por ejemplo: identificamos 1.050 k€ de economías totales para Magic Hotel Group. La facturación de Ayming sería: 500 × 20 % + 500 × 17 % + 50 × 14 % = 100 + 85 + 7 = 192 k€.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
+  </section>
+
+<section class="slide" data-chapter="futuro">
+  <style>
+    .slide[data-chapter="futuro"] .fut-cols { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-24); max-width: 1200px; margin: 0 auto; }
+    .slide[data-chapter="futuro"] .fut-card { background: var(--bg-white); border: 1px solid #e9f0f5; border-top: 5px solid var(--blue-primary); border-radius: var(--radius-xl); box-shadow: 0 6px 24px rgba(var(--blue-dark-rgb), .06); padding: var(--space-20) var(--space-24); text-align: left; }
+    .slide[data-chapter="futuro"] .fut-card.opt { border-top-color: var(--gradient-green-end); }
+    .slide[data-chapter="futuro"] .fut-card h3 { display: flex; align-items: center; gap: var(--space-12); font-size: 18px; color: var(--blue-dark); margin: 0 0 var(--space-10); }
+    .slide[data-chapter="futuro"] .fut-ic { width: 38px; height: 38px; border-radius: var(--radius-circle); background: var(--blue-primary); display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .slide[data-chapter="futuro"] .fut-card.opt .fut-ic { background: var(--gradient-green-end); }
+    .slide[data-chapter="futuro"] .fut-ic svg { width: 19px; height: 19px; color: var(--bg-white); }
+    .slide[data-chapter="futuro"] .fut-tag { display: inline-block; font-size: 12px; font-weight: var(--weight-semibold); padding: 4px var(--space-12); border-radius: 999px; background: rgba(var(--blue-primary-rgb, 0, 174, 239), .12); color: var(--blue-dark); margin-bottom: var(--space-14); }
+    .slide[data-chapter="futuro"] .fut-card.opt .fut-tag { background: rgba(var(--gradient-green-end-rgb), .14); color: var(--green-dark, #068367); }
+    .slide[data-chapter="futuro"] .fut-list { list-style: none; margin: 0; padding: 0; }
+    .slide[data-chapter="futuro"] .fut-list li { position: relative; padding-left: var(--space-18); margin-bottom: var(--space-12); font-size: 14px; line-height: 1.45; color: #3d4d5a; }
+    .slide[data-chapter="futuro"] .fut-list li:last-child { margin-bottom: 0; }
+    .slide[data-chapter="futuro"] .fut-list li::before { content: ''; position: absolute; left: 0; top: 7px; width: 7px; height: 7px; border-radius: var(--radius-circle); background: var(--blue-primary); }
+    .slide[data-chapter="futuro"] .fut-card.opt .fut-list li::before { background: var(--gradient-green-end); }
+    .slide[data-chapter="futuro"] .fut-note { box-sizing: border-box; align-self: stretch; margin: var(--space-20) 0 0; background: var(--blue-dark); color: var(--bg-white); border-radius: var(--radius-xl); padding: var(--space-16) var(--space-24); font-size: 14px; line-height: 1.5; text-align: left; box-shadow: 0 8px 24px rgba(var(--blue-dark-rgb), .18); }
+  </style>
+  <div class="slide-inner">
+    <h1 class="slide-title">M&aacute;s all&aacute; de la recuperaci&oacute;n hist&oacute;rica: una visi&oacute;n a futuro</h1>
+    <div class="fut-cols">
+      <div class="fut-card">
+        <h3><span class="fut-ic"><i data-lucide="file-check"></i></span>Dentro del alcance del RFP</h3>
+        <span class="fut-tag">Sin honorarios sobre los ahorros futuros</span>
+        <ul class="fut-list">
+          <li>Identificaci&oacute;n y cuantificaci&oacute;n de las oportunidades de ahorro futuro.</li>
+          <li>Recomendaciones para corregir y optimizar los procesos de cotizaci&oacute;n.</li>
+          <li>Propuesta de medidas preventivas y controles permanentes.</li>
+          <li>Sin compromiso de implementaci&oacute;n por parte de Magic Hotel Group.</li>
+        </ul>
+      </div>
+      <div class="fut-card opt">
+        <h3><span class="fut-ic"><i data-lucide="plus-circle"></i></span>Servicios complementarios opcionales</h3>
+        <span class="fut-tag">Propuesta econ&oacute;mica independiente</span>
+        <ul class="fut-list">
+          <li>Acompa&ntilde;amiento en la implementaci&oacute;n de las optimizaciones identificadas.</li>
+          <li>Apoyo en la parametrizaci&oacute;n y validaci&oacute;n de los c&aacute;lculos de n&oacute;mina.</li>
+          <li>Servicios recurrentes de control y optimizaci&oacute;n de cotizaciones.</li>
+          <li>Soluciones de externalizaci&oacute;n de procesos (BPO) adaptadas a las necesidades del grupo.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="fut-note">Cualquier servicio complementario podr&aacute; formalizarse mediante una propuesta econ&oacute;mica a precio fijo, con un alcance definido y previa aprobaci&oacute;n expresa de Magic Hotel Group.</div>
+  </div>
+  <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
+</section>
+
+<section class="slide" data-chapter="gracias">
+    <div class="slide-inner">
+        <div class="gracias-left">
+          <div class="gracias-logos">
+            <img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming">
+            <span class="gl-sep">&times;</span>
+            <img src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/magic-logo.png" alt="Magic Hotel Group">
+          </div>
+          <p class="gracias-lead">Gracias.</p>
+          <div class="gc-row">
+            <div class="gc-ic"><i data-lucide="globe"></i></div>
+            <div class="gc-text">www.ayming.com</div>
+          </div>
+          <div class="gc-row">
+            <div class="gc-ic"><i data-lucide="mail"></i></div>
+            <div class="gc-text">Olivier Meynard<div class="gc-sub">omeynard@ayming.com</div></div>
+          </div>
+          <div class="gc-row">
+            <div class="gc-ic"><i data-lucide="map-pin"></i></div>
+            <div class="gc-text">Ayming España<div class="gc-sub">Paseo de la Castellana 91, planta 13, 28046 Madrid</div></div>
+          </div>
+          <div class="gc-row">
+            <div class="gc-ic"><i data-lucide="map-pin"></i></div>
+            <div class="gc-text">Ayming International<div class="gc-sub">114 rue Chaptal, 92300 Levallois-Perret, Francia</div></div>
+          </div>
+        </div>
+    </div>
+    <div class="gracias-photo">
+      <img src="https://ayming-france.github.io/assets/imagery/es-cotizaciones-sociales/magic-gracias.jpg" alt="Magic Hotel Group">
+    </div>
+    <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
+  </section>
+<!-- END SLIDES -->
+
+  </main>
+
+
+  <div class="keyboard-hint">
+    <span><span class="key" id="key-prev">&larr;</span><span class="key" id="key-next">&rarr;</span> Navegar</span>
+    <span><span class="key" id="key-fullscreen">F</span> Pantalla completa</span>
+  </div>
+
+  <script src="https://ayming-france.github.io/assets/engine/slides.js"></script>
+  <script src="https://ayming-france.github.io/assets/engine/lucide.min.js"></script>
+  <script>lucide.createIcons();</script>
+
+</body>
+</html>
